@@ -1,19 +1,14 @@
 
 
-
-
-
-
-#EXTM3U x-tvg-url="https://iptvx.one/epg/epg_lite.xml.gz; http://gabbarit.drm-play.com/epg_1.xml.gz"
-
-
+#EXTM3U url-tvg="https://iptvx.one/epg/epg_lite.xml.gz;"
+#EXTM3U x-tvg-url="https://iptvx.one/epg/epg_lite.xml.gz;"
 
 
 #PLAYLIST:experimental
 
 
 #EXTM3U
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.21.11.26 21:40" ,ОБН.21.11.26 21:40
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.01.12.26 18:34" ,ОБН.01.12.26 18:34
 https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 
 

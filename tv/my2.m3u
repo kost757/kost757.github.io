@@ -10,7 +10,7 @@
 
 
 #EXTM3U
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.21.11.26 21:44" ,ОБН.21.11.26 21:44
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.01.12.26 18:34" ,ОБН.01.12.26 18:34
 https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 
 
@@ -553,7 +553,7 @@ http://185.46.16.239:8000/STS
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://streaming.televizor-24-tochka.ru/live/16.m3u8
-#EXTINF:-1 tvg-id="STS.ru@SD"group-title="Развлекательные" ,СТС..
+#EXTINF:-1 tvg-id="СТС (+4)"group-title="Развлекательные" ,СТС+4..
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
 #EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные" ,СТС Int.
 http://158.101.222.193:88/georgia_play.php?id=ctctv
@@ -1028,7 +1028,7 @@ http://dmi3y-tv.online/hls/CH_DOMKINO.m3u8
 
 #EXTINF:-1 tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино
 https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
-#EXTINF:-1tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)",Дом кино beetv
+#EXTINF:-1tvg-id="Дом кино Int." tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)",Дом кино Int beetv
 https://ucdn.beetv.kz/bpk-tv/000000050/tve/index.m3u8
 #EXTINF:-1 tvg-id="domkino-premium" tvg-logo="https://iptvx.one/picons/domkino-premium.png" group-title="Кино и сериалы (Российские)" ,Дом Кино Премиум  (dmi3y-tv) 
 http://dmi3y-tv.online/hls/CH_DOMKINOPREMIUM.m3u8
