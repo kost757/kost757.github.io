@@ -10,7 +10,7 @@
 
 
 #EXTM3U
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.01.12.26 18:34" ,ОБН.01.12.26 18:34
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,ОБН.02.12.26 18:34
 https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 
 
@@ -549,11 +549,14 @@ http://185.46.16.239:8000/STS
 
 ##EXTVLCOPT:http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"
 
-#EXTINF:-1 tvg-id="STS.ru@SD"group-title="Развлекательные" ,СТС.
+#EXTINF:-1 tvg-id="STS"group-title="Развлекательные" ,СТС.
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://streaming.televizor-24-tochka.ru/live/16.m3u8
-#EXTINF:-1 tvg-id="СТС (+4)"group-title="Развлекательные" ,СТС+4..
+#EXTINF:-1 tvg-id="STS"group-title="Развлекательные" ,СТС..
+http://31.148.5.241/kanal_13/index.m3u8
+
+#EXTINF:-1 tvg-id="СТС (+4)"group-title="Развлекательные" ,СТС+4
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
 #EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные" ,СТС Int.
 http://158.101.222.193:88/georgia_play.php?id=ctctv
@@ -1018,6 +1021,11 @@ http://dmi3y-tv.online/hls/CH_TV1000RUSSKOEKINO.m3u8
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,Viju TV1000 русское HD (dmi3y-tv) 
 http://dmi3y-tv.online/hls/CH_TV1000RUSSKOEKINOHD.m3u8
 
+
+#EXTINF:-1  tvg-id="smotrim-100-gorkogo" tvg-logo="https://thumb.wikimedia.org/wikipedia/ru/thumb/2/24/Gorky_Film_Studio_logo.svg/1920px-Gorky_Film_Studio_logo.svg.png" group-title="Кино и сериалы (Российские)",Киностудия Горького (Smotrim)
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1  tvg-id="smotrim-100-gorkogo" tvg-logo=" " group-title="Кино и сериалы (Российские)",Классика (Smotrim)
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 
 #EXTINF:-1  tvg-id="denpobedy" tvg-logo="https://iptvx.one/picons/denpobedy.png" group-title="Кино и сериалы (Российские)",День Победы HD
 
