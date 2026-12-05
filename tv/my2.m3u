@@ -14,6 +14,32 @@
 https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 
 
+
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,0ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_0/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,1ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_1/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,2ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_2/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,3ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_3/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,4ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_4/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,5ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_5/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,6ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_6/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,7ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_7/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,8ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_8/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,9ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_9/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,10ОБН.02.12.26 18:34
+http://31.148.5.241/kanal_10/index.m3u8
+
+
+
 #EXTINF:-1 tvg-id="NTVVitrina.ru@SD"  group-title="Общественные"  ,Витрина
 https://cdn.ntv.ru/vitrina/index.m3u8
 
@@ -41,6 +67,8 @@ https://streaming.thestream.cyou/live/210.m3u8
 
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,Первй канал HD
 https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,Первй канал (спутник)
+http://31.148.5.241/kanal_1/index.m3u8
 
 #EXTINF:-1 tvg-id="rtr-planeta-eu" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="Общественные",RTR Planeta Europe [Geo-blocked]
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
@@ -219,6 +247,38 @@ https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="ntv-pl1"  group-title="Федеральные плюс"  ,НТВ +1 (576p)
 https://cdn.ntv.ru/ntv1/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv-pl2" group-title="Федеральные плюс" ,НТВ +2 (576p)
@@ -339,6 +399,42 @@ https://player.smotrim.ru/iframe/stream/live_id/985d5c7b-9727-4942-a4ba-a6e852ca
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://iptvx.one/picons/eurosport1.png" group-title="Спортивные" ,Eurosport 1
 
 #EXTINF:-1 tvg-id="eurosport2" tvg-logo="https://iptvx.one/picons/eurosport2.png" group-title="Спортивные" ,Eurosport 2
@@ -373,6 +469,41 @@ http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="univer-tv" tvg-logo="https://iptvx.one/picons/univer-tv.png" group-title="Познавательные" ,UNIVER
 #EXTVLCOPT:http-user-agent="#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"
 https://cdn.universmotri.ru/live/hq.sdp/playlist.m3u8
@@ -386,6 +517,41 @@ http://retj.educom.ru/mosobrtv/tv1/index.m3u8
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="rodnoy-kanal" tvg-logo="https://iptvx.one/picons/rodnoy-kanal.png" group-title="Познавательные" ,Родной канал
 https://n1.slavmir.tv/live/slavmir/chunklist.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -461,6 +627,39 @@ http://dmi3y-tv.online/hls/smotrim/CH_DETSKOE.m3u8
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="belarus3" tvg-logo="https://iptvx.one/picons/belarus3hd.png" group-title="Культура" ,Беларусь 3 HD
 https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_w1684528521_b5160000_sleng.m3u8
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://iptvx.one/picons/kultura.png" group-title="Культура",Россия К HD
@@ -476,6 +675,32 @@ https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="angel-tv" tvg-logo="https://iptvx.one/picons/angel-tv.png" group-title="Христианские" ,Angel TV
 https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://iptvx.one/picons/2136.png" group-title="Христианские" ,Life TV
@@ -488,6 +713,39 @@ http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/tracks-v1a1/mono.m3u8?hls_proxy_h
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-id="spas" tvg-logo="https://iptvx.one/picons/spas.png" group-title="Христианские" ,Спас
 http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -705,6 +963,28 @@ http://stream.mcquack.net/211/index.m3u8
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="tvmchannel" tvg-logo="https://iptvx.one/picons/tvmchannel.png" group-title="Развлекательные (Местные)" ,TVM Channel
 
 #EXTINF:-1 tvg-id="vot-tv" tvg-logo="https://iptvx.one/picons/vot-tv.png" group-title="Развлекательные (Местные)" ,ВОТ ТВ
@@ -740,6 +1020,34 @@ https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="tochka-tv" tvg-logo="https://iptvx.one/picons/tochka-tv.png" group-title="Развлекательные (Местные)" ,Точка ТВ
 
 #EXTINF:-1 tvg-id="tcb" tvg-logo="https://iptvx.one/picons/tcb.png" group-title="Развлекательные (Местные)" ,ТСВ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -832,10 +1140,30 @@ http://dmi3y-tv.online/hls/smotrim/CH_RADIO_ROSSII.m3u8
 
 
 
-#EXTINF:-1 group-title="111",Киносемья
-http://dmi3y-tv.online/hls/smotrim/CH_RADIO_ROSSII.m3u8
-http://185.121.1.163:8083/Kinosemya/index.m3u8
-https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 #EXTINF:-1 group-title="Кино и сериалы",Жизнь и кино (Rutube)
@@ -1032,6 +1360,29 @@ https://ucdn.beetv.kz/bpk-tv/000008136/tve/index.m3u8
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="kinojam1" tvg-logo="https://iptvx.one/picons/kinojam1.png" group-title="Кино и сериалы (Российские)",Kinojam 1
 
 #EXTINF:-1 tvg-id="kinojam2" tvg-logo="https://iptvx.one/picons/kinojam2.png" group-title="Кино и сериалы (Российские)" ,Kinojam 2
@@ -1136,6 +1487,9 @@ http://catchup.videoline.ru/asvtv/index.m3u8
 
 #EXTINF:-1 tvg-id="russkaya-komedia" tvg-logo="https://iptvx.one/picons/russkaya-komedia.png" group-title="Кино и сериалы (Российские)",Русская комедия
 
+#EXTINF:-1 tvg-id="nashe-novoe-kino" tvg-logo="https://epg.iptvx.one/picons/nashe-novoe-kino.png" group-title="Кино и сериалы (Российские)",Наше новое кино
+
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-id="russky-bestseller" tvg-logo="https://iptvx.one/picons/russky-bestseller.png" group-title="Кино и сериалы (Российские)" ,Русский бестселлер
 
 #EXTINF:-1 tvg-id="russky-detektiv" tvg-logo="https://iptvx.one/picons/russky-detektiv.png" group-title="Кино и сериалы (Российские)" ,Русский детектив
