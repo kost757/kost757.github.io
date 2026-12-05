@@ -835,7 +835,7 @@ http://dmi3y-tv.online/hls/smotrim/CH_RADIO_ROSSII.m3u8
 #EXTINF:-1 group-title="111",Киносемья
 http://dmi3y-tv.online/hls/smotrim/CH_RADIO_ROSSII.m3u8
 http://185.121.1.163:8083/Kinosemya/index.m3u8
-
+https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 
 
 #EXTINF:-1 group-title="Кино и сериалы",Жизнь и кино (Rutube)
@@ -877,7 +877,8 @@ http://dmi3y-tv.online/hls/smotrim/CH_KINO_I_SERIALY.m3u8
 http://dmi3y-tv.online/hls/smotrim/CH_LYUBOV.m3u8
 #EXTINF:-1 tvg-id="Kinouzhas" tvg-logo="https://i.imgur.com/mAcAAQF.png" group-title="Кино и сериалы",Киноужас (576p)
 http://stream.mcquack.net/278/index.m3u8
-
+#EXTINF:-1 tvg-id="Kinouzhas" tvg-logo="https://i.imgur.com/mAcAAQF.png" group-title="Кино и сериалы",Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 tvg-id="sony-turbo" tvg-logo="https://iptvx.one/picons/sony-turbo.png" group-title="Кино и сериалы",.black
 http://158.101.222.193:88/georgia_play.php?id=black
 #EXTINF:-1 tvg-id="sony-tv" tvg-logo="https://iptvx.one/picons/sony.png" group-title="Кино и сериалы" ,.red
