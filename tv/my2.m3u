@@ -15,29 +15,7 @@ https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,0ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_0/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,1ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_1/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,2ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_2/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,3ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_3/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,4ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_4/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,5ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_5/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,6ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_6/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,7ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_7/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,8ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_8/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,9ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_9/index.m3u8
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.02.12.26 18:34" ,10ОБН.02.12.26 18:34
-http://31.148.5.241/kanal_10/index.m3u8
-
+ 
 
 
 #EXTINF:-1 tvg-id="NTVVitrina.ru@SD"  group-title="Общественные"  ,Витрина
@@ -277,8 +255,8 @@ https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist
 
 
 
-
-
+#EXTINF:-1 tvg-id="pervy-pl9"  group-title="Федеральные плюс"  ,Первый канал +9 (576p)
+http://31.148.5.241/kanal_1/index.m3u8
 #EXTINF:-1 tvg-id="ntv-pl1"  group-title="Федеральные плюс"  ,НТВ +1 (576p)
 https://cdn.ntv.ru/ntv1/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv-pl2" group-title="Федеральные плюс" ,НТВ +2 (576p)
@@ -328,29 +306,29 @@ http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAK_7.m3u8
 #EXTINF:-1  tvg-id="kultura" group-title="Федеральные плюс",Россия К HD (+7)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAKHD_7.m3u8
 
-#EXTINF:-1  tvg-id="CH_RUSSIA1_2" group-title="Федеральные плюс",Россия 1 (+2) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl2" group-title="Федеральные плюс",Россия 1 (+2) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1_2.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_2" group-title="Федеральные плюс",Россия 1 HD (+2) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl2" group-title="Федеральные плюс",Россия 1 HD (+2) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_2.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_4"  group-title="Федеральные плюс",Россия 1 (+4) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl4"  group-title="Федеральные плюс",Россия 1 (+4) (dmi3y-tv)
 http://dmi3y-tv.online/hls/T2/CH_RUSSIA1_4.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_4" group-title="Федеральные плюс",Россия 1 HD (+4) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl4" group-title="Федеральные плюс",Россия 1 HD (+4) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_4.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_6"  group-title="Федеральные плюс",Россия 1 (+6) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl6"  group-title="Федеральные плюс",Россия 1 (+6) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1_6.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_6"  group-title="Федеральные плюс",Россия 1 HD (+6) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl6"  group-title="Федеральные плюс",Россия 1 HD (+6) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_6.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_7"  group-title="Федеральные плюс",Россия 1 (+7) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl7"  group-title="Федеральные плюс",Россия 1 (+7) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1_7.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_7"  group-title="Федеральные плюс",Россия 1 HD (+7) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl7"  group-title="Федеральные плюс",Россия 1 HD (+7) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_7.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_8"  group-title="Федеральные плюс",Россия 1 (+8) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl8"  group-title="Федеральные плюс",Россия 1 (+8) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1_8.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_8" group-title="Федеральные плюс",Россия 1 HD (+8) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl8" group-title="Федеральные плюс",Россия 1 HD (+8) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_8.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_9"  group-title="Федеральные плюс",Россия 1 (+9) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl9"  group-title="Федеральные плюс",Россия 1 (+9) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1_9.m3u8
-#EXTINF:-1  tvg-id="CH_RUSSIA1_9"  group-title="Федеральные плюс",Россия 1 HD (+9) (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia1-pl9"  group-title="Федеральные плюс",Россия 1 HD (+9) (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_9.m3u8
 
 #EXTINF:-1 group-title="Федеральные плюс",Россия 24 (+2)
