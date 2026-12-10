@@ -10,8 +10,8 @@
 
 
 #EXTM3U
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.06.12.26 02:10" ,ОБН.06.12.26 02:10
-https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.10.12.26 12:58" ,ОБН.10.12.26 12:58
+https://cdn.ntv.ru/vitrina/index.m3u8
 
 
 
@@ -44,7 +44,9 @@ https://streaming.televizor-24-tochka.ru/live/4.m3u8
 https://streaming.thestream.cyou/live/210.m3u8
 
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,Первй канал HD
-https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+https://1tv-live-gcore.servicecdn.ru/dash-live2/streams/1tv-dvr/1tvdash.mpd
+
+
 
 #EXTINF:-1 tvg-id="rtr-planeta-eu" tvg-logo="https://i.imgur.com/0YEahxs.png" group-title="Общественные",RTR Planeta Europe [Geo-blocked]
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
@@ -253,8 +255,6 @@ https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist
 
 
 
-#EXTINF:-1 tvg-id="pervy-pl9"  group-title="Федеральные плюс"  ,Первый канал +9 (576p)
-http://31.148.5.241/kanal_1/index.m3u8
 
 #EXTINF:-1 tvg-id="pervy-pl7"  group-title="Федеральные плюс"  ,Первый канал +7 (576p)
 http://31.148.5.241/kanal_1/index.m3u8
@@ -1368,10 +1368,7 @@ https://ucdn.beetv.kz/bpk-tv/000008136/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="star-cinema" tvg-logo="https://iptvx.one/picons/star-cinema.png" group-title="Кино и сериалы (Российские)" ,Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-#EXTINF:-1 tvg-id="star-family" tvg-logo="https://iptvx.one/picons/star-family.png" group-title="Кино и сериалы (Российские)",Star Family
 
-#EXTINF:-1 tvg-id="start-air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="Кино и сериалы (Российские)" ,Start Air
-http://livetv.mylifeisgood.net.ru/channels/strwc.m3u8
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,Viju TV1000 русское
 http://158.101.222.193:88/georgia_play.php?id=tv1000rukino
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,TV1000 русское HD beetv
@@ -1386,7 +1383,8 @@ http://dmi3y-tv.online/hls/CH_TV1000RUSSKOEKINOHD.m3u8
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1  tvg-id="smotrim-100-klassika" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-klassika.png" group-title="Кино и сериалы (Российские)",Классика (Smotrim)
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-
+#EXTINF:-1 tvg-id="smotrim-100-klassika" group-title="Кино и сериалы (Российские)",СМОТРИМ 100% КЛАССИКА (dmi3y-tv) 
+http://dmi3y-tv.online/hls/smotrim/CH_CLASSICA.m3u8
 #EXTINF:-1  tvg-id="denpobedy" tvg-logo="https://iptvx.one/picons/denpobedy.png" group-title="Кино и сериалы (Российские)",День Победы HD
 
 #EXTINF:-1 tvg-id="Domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино
@@ -1407,8 +1405,7 @@ https://ucdn.beetv.kz/bpk-tv/000002943/tve/index.m3u8
 #EXTINF:-1 tvg-id="dushevnoe" tvg-logo="https://iptvx.one/picons/dushevnoe-hd.png" group-title="Кино и сериалы (Российские)",Душевное HD
 #EXTINF:-1 tvg-id="smotrim-100-muzhskoe" group-title="Кино и сериалы (Российские)",СМОТРИМ 100% МУЖСКОЕ (dmi3y-tv) 
 http://dmi3y-tv.online/hls/smotrim/CH_MUZHSKOE.m3u8
-#EXTINF:-1 tvg-id="smotrim-100-klassika" group-title="Кино и сериалы (Российские)",СМОТРИМ 100% КЛАССИКА (dmi3y-tv) 
-http://dmi3y-tv.online/hls/smotrim/CH_CLASSICA.m3u8
+
 #EXTINF:-1 tvg-id="russky-roman" group-title="Кино и сериалы (Российские)",Русский роман
 http://dmi3y-tv.online/hls/CH_RUSSKIY_ROMAN.m3u8
 #EXTINF:-1 tvg-id="russky-roman" group-title="Кино и сериалы (Российские)",Русский роман.
@@ -1428,7 +1425,7 @@ http://31.148.48.15:80/Mir_Seriala/index.m3u8
 
 #EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино и сериалы (Российские)" ,Мосфильм. Золотая коллекция
 http://185.121.1.163:8083/Mosfilm/index.m3u8
-#EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино и сериалы (Российские)",Мосфильм. Золотая коллекция beetv (-1)
+#EXTINF:-1 tvg-id="mosfilm-int" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино и сериалы (Российские)",Мосфильм. Золотая коллекция Int beetv (+2)
 https://ucdn.beetv.kz/bpk-tv/000006365/tve/index.m3u8
 #EXTINF:-1  tvg-id="mosfilm" group-title="Кино и сериалы (Российские)" tvg-logo="https://iptvx.one/picons/mosfilm.png",Мосфильм. Золотая коллекция.
 http://178.134.1.158:8081/mosfilm/index.m3u8
