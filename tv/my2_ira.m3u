@@ -8,8 +8,8 @@
 
 
 #EXTM3U
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.10.12.26 12:58" ,ОБН.10.12.26 12:58
-https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.12.12.26 02:20" ,ОБН.12.12.26 02:20
+https://cdn.ntv.ru/vitrina/index.m3u8
 
 
 #EXTINF:-1 tvg-id="NTVVitrina.ru@SD"  group-title="Общественные"  ,Витрина
@@ -144,9 +144,16 @@ http://185.57.68.33/40/index.m3u8
 http://195.64.140.147:10180/180
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" ,Загородная жизнь HD beetv
 https://ucdn.beetv.kz/bpk-tv/000000289/tve/index.m3u8
+#EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" ,Загородная Жизнь  TEST
+https://tvcdnpotok.com/ZgfLh-BMRtiLjl_uBLNPMA/195/1797041861/index.m3u8
 
 #EXTINF:-1 tvg-id="zagorodny" tvg-logo="https://iptvx.one/picons/zagorodny.png" group-title="Развлекательные" ,Загородный
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Zagorod_TV
+
+#EXTINF:-1 tvg-id="zagorodny-int" tvg-logo="https://iptvx.one/picons/zagorodny-int.png" group-title="Развлекательные",Загородный Int.(Rutube)
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=LM5OToKrapiRTkmjc3cBlQ&e=2077359307&scheme=https
+#EXTINF:-1 tvg-id="zagorodny-int" tvg-logo="https://iptvx.one/picons/zagorodny-int.png" group-title="Развлекательные",Загородный  Int(Rutube)  TEST
+https://salam-kz-nls-65.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/M_pBmE3DLcD-ioZAGKMwew/stream/genetta-402.ntv.rutube.ru/cGQGkNSd1rsKZGZpPrNdbA/1797628351/406973c72e9d0449feef05ef7811ad01/360p_stream.m3u8
 #EXTINF:-1 tvg-id="usadba" tvg-logo="https://iptvx.one/picons/usadba.png" group-title="Развлекательные" ,Усадьба
 http://stream.mcquack.net/211/index.m3u8
 

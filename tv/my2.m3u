@@ -10,7 +10,7 @@
 
 
 #EXTM3U
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН.10.12.26 12:58" ,ОБН.10.12.26 12:58
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН-2-.12.12.26 02:20" ,ОБН-2-.12.12.26 02:20
 https://cdn.ntv.ru/vitrina/index.m3u8
 
 
@@ -26,11 +26,10 @@ https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="360.ru@SD",360° (1080p)
+#EXTINF:-1 group-title="Развлекательные",tvg-id="360.ru@SD",360° (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="360News.ru@SD",360° Новости (1080p)
+#EXTINF:-1 group-title="Развлекательные",tvg-id="360News.ru@SD",360° Новости (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-
 
 
 
@@ -85,8 +84,7 @@ http://dmi3y-tv.online/hls/smotrim/T2/CH_PLANETARTRHD720_SNG.m3u8
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://streaming.televizor-24-tochka.ru/live/5.m3u8
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="Общественные" ,Россия 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/index.m3u8
+
 
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="Общественные" ,НТВ HD
 https://cdn.ntv.ru/ntv0/playlist.m3u8
@@ -98,11 +96,7 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=20
 http://dmi3y-tv.online/hls/T2/CH_NTVHD.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="Общественные",НТВ  (dmi3y-tv)
 http://dmi3y-tv.online/hls/T2/CH_NTV.m3u8
-#EXTINF:-1 tvg-id="NTv"  tvg-logo="https://iptvx.one/picons/ntv.png"  group-title="Общественные" ,НТВ SD
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-http://31.148.5.241/kanal_4/index.m3u8
-#EXTINF:-1 tvg-id="NTv"  tvg-logo="https://iptvx.one/picons/ntv.png"  group-title="Общественные" ,НТВ SD.
-http://31.148.5.241/kanal_4/index.m3u8
+
 #EXTINF:-1 tvg-id="NTv"  tvg-logo="https://iptvx.one/picons/ntv.png"  group-title="Общественные" ,НТВ SD. (ntv)
 https://cdn.ntv.ru/ntv-spb/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -124,15 +118,10 @@ https://streaming.televizor-24-tochka.ru/live/8.m3u8
 https://streaming.televizor-24-tochka.ru/live/13.m3u8
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://iptvx.one/picons/tvcentr.png" group-title="Общественные" ,ТВ Центр
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
-#EXTINF:-1  tvg-id="tvcentr"   tvg-logo="https://iptvx.one/picons/tvcentr.png"  group-title="Общественные",ТВЦ  (dmi3y-tv)
-http://dmi3y-tv.online/hls/T2/CH_TVC.m3u8
-#EXTINF:-1  tvg-id="tvci" group-title="Общественные",ТВЦ International (dmi3y-tv) 
-http://dmi3y-tv.online/hls/T2/CH_TVC_INTERNATIONAL.m3u8
 
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/18.png" group-title="Общественные" ,Рен ТВ Int beetv
 https://ucdn.beetv.kz/bpk-tv/000002472/tve/index.m3u8 
-#EXTINF:-1 tvg-id="rentv-int"  tvg-logo="https://iptvx.one/picons/18.png" group-title="Общественные" ,Рен ТВ Int  (dmi3y-tv)
-http://dmi3y-tv.online/hls/T2/CH_RENTV_INTERNATIONAL.m3u8
+
 #EXTINF:-1 tvg-id="rentv" tvg-logo="https://iptvx.one/picons/18.png" group-title="Общественные" ,Рен ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://31.131.141.195:8000/play/2010/index.m3u8
@@ -198,8 +187,7 @@ http://194.158.222.36:6102
 https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8
 #EXTINF:-1 tvg-id="ratnik" tvg-logo="https://iptvx.one/picons/ratnik.png" group-title="Общественные" ,Ратник HD
 
-#EXTINF:-1 tvg-id="SanktPeterburg.ru@SD" group-title="Общественные" ,Санкт-Петербург
-https://player.smotrim.ru/iframe/stream/live_id/1a30bc46-0b5f-4f48-a3df-97e33bde0aa8
+
 
 #EXTINF:-1 tvg-id="ntv-pravo" group-title="Общественные" ,НТВ Право (576p)
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
@@ -213,11 +201,6 @@ https://cdn.ntv.ru/th_hit/playlist.m3u8
 #EXTINF:-1 tvg-id="tcb" tvg-logo="https://iptvx.one/picons/tcb.png" group-title="Общественные" ,ТСВ
 #EXTINF:-1 tvg-id="VmesteRF.ru@SD" group-title="Общественные" ,Вместе РФ
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="LenTV24.ru@SD" group-title="Общественные" ,ЛенТВ24
-https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
-#EXTINF:-1 tvg-id="Moskva24.ru@SD" group-title="Общественные" ,Москва 24
-https://player.smotrim.ru/iframe/stream/live_id/efab3cbe-a29c-45f0-9596-5cb4f1ce7fbe
-https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
 
 
 
@@ -255,6 +238,12 @@ https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist
 
 
 
+
+
+#EXTINF:-1  tvg-id="pervy-pl4" group-title="ЭФИРНЫЕ",Первый канал (+4)
+http://dmi3y-tv.online/hls/T2/CH_1TV_4.m3u8
+#EXTINF:-1  tvg-id="pervy-pl8" group-title="ЭФИРНЫЕ",Первый канал (+8)
+http://dmi3y-tv.online/hls/T2/CH_1TV_8.m3u8
 
 #EXTINF:-1 tvg-id="pervy-pl7"  group-title="Федеральные плюс"  ,Первый канал +7 (576p)
 http://31.148.5.241/kanal_1/index.m3u8
@@ -337,6 +326,17 @@ http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_2.m3u8
 #EXTINF:-1 group-title="Федеральные плюс",Россия 24 (+3)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_3.m3u8
 #EXTINF:-1 group-title="Федеральные плюс",Россия 24 (+6)
+#EXTINF:-1 tvg-id="zvezda-pl4" group-title="ЭФИРНЫЕ",Звезда (+4)
+http://dmi3y-tv.online/hls/T2/CH_ZVEZDA_4.m3u8
+#EXTINF:-1 tvg-id="mir-pl2" group-title="ЭФИРНЫЕ",МИР (+2)
+http://dmi3y-tv.online/hls/T2/CH_MIR_2.m3u8
+#EXTINF:-1  tvg-id="mir-pl4" group-title="ЭФИРНЫЕ",МИР (+4)
+http://dmi3y-tv.online/hls/T2/CH_MIR_4.m3u8
+#EXTINF:-1 tvg-id="mir-pl7" group-title="ЭФИРНЫЕ",МИР (+7)
+http://dmi3y-tv.online/hls/T2/CH_MIR_7.m3u8
+
+
+
 
 
 
@@ -647,7 +647,7 @@ http://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/kultura-hd/index.m3u8
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAK.m3u8
 #EXTINF:-1  tvg-id="kultura"  group-title="Культура",Россия К HD (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAKHD.m3u8 
-#EXTINF:-1 tvg-id="teatr" tvg-logo="https://iptvx.one/picons/teatr.png" group-title="" ,Театр
+#EXTINF:-1 tvg-id="teatr" tvg-logo="https://iptvx.one/picons/teatr.png" group-title="Развлекательные" ,Театр
 http://195.26.83.96:7005/play/16/index.m3u8
 #EXTINF:-1 tvg-id="kultura" group-title="Культура" ,Россия К (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
@@ -745,8 +745,9 @@ http://195.64.140.147:10029/29
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
 
 
-#EXTINF:-1 tvg-id="nostalgia" group-title="Развлекательные" tvg-logo="http://rafail1982.uz/logo/Ностальгия.png",Ностальгия
-http://176.118.197.101/Nostalgiya/index.m3u8
+
+
+
 #EXTINF:-1 tvg-id="nostalgia" group-title="Развлекательные" tvg-logo="http://rafail1982.uz/logo/Ностальгия.png",Ностальгия.
 http://195.64.140.147:10167/167
 #EXTINF:-1 tvg-id="gags-network" tvg-logo="https://iptvx.one/picons/gags-network.png" group-title="Развлекательные" ,Gags Network
@@ -811,8 +812,7 @@ http://31.148.5.241/kanal_13/index.m3u8
 http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 tvg-id="СТС (+4)"group-title="Развлекательные" ,СТС+4
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
-#EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные" ,СТС Int.
-http://158.101.222.193:88/georgia_play.php?id=ctctv
+
 #EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные" ,СТС Int.
 http://158.101.222.193:88/georgia_play.php?id=ctctv
 #EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные",СТС International beetv
@@ -894,20 +894,21 @@ http://193.25.8.59:8000/drive
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Eda
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" ,Загородная Жизнь
 http://185.57.68.33/40/index.m3u8
-#EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" ,Загородная Жизнь.
+#EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" ,Загородная Жизнь?
 http://195.64.140.147:10180/180
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" ,Загородная жизнь HD beetv
 https://ucdn.beetv.kz/bpk-tv/000000289/tve/index.m3u8
+#EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" ,Загородная Жизнь  TEST
+https://tvcdnpotok.com/ZgfLh-BMRtiLjl_uBLNPMA/195/1797041861/index.m3u8
 
-#EXTINF:-1 tvg-id="zagorodny" tvg-logo="https://iptvx.one/picons/zagorodny.png" group-title="Развлекательные" ,Загородный
+#EXTINF:-1 tvg-id="zagorodny" tvg-logo="https://iptvx.one/picons/zagorodny.png" group-title="Развлекательные" ,Загородный  ?
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Zagorod_TV
-#EXTINF:-1 tvg-id="zagorodny-int" tvg-logo="https://iptvx.one/picons/zagorodny-int.png" group-title="Развлекательные",Загородный Int. HD
+#EXTINF:-1 tvg-id="zagorodny-int" tvg-logo="https://iptvx.one/picons/zagorodny-int.png" group-title="Развлекательные",Загородный Int. HD  ?
 http://livetv.mylifeisgood.net.ru/channels/zagorodint.m3u8
 #EXTINF:-1 tvg-id="zagorodny-int" tvg-logo="https://iptvx.one/picons/zagorodny-int.png" group-title="Развлекательные",Загородный Int.(Rutube)
 https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=LM5OToKrapiRTkmjc3cBlQ&e=2077359307&scheme=https
-
-#EXTINF:-1 tvg-id="zagorodny" tvg-logo="https://iptvx.one/picons/zagorodny.png" group-title="Развлекательные" ,Загородный (dmi3y-tv) 
-http://dmi3y-tv.online/hls/CH_ZAGORODNY.m3u8
+#EXTINF:-1 tvg-id="zagorodny-int" tvg-logo="https://iptvx.one/picons/zagorodny-int.png" group-title="Развлекательные",Загородный  Int(Rutube)  TEST
+https://salam-kz-nls-65.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/M_pBmE3DLcD-ioZAGKMwew/stream/genetta-402.ntv.rutube.ru/cGQGkNSd1rsKZGZpPrNdbA/1797628351/406973c72e9d0449feef05ef7811ad01/360p_stream.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://only4.tv/ch/8903.png" group-title="Развлекательные" ,Кулинар ТВ
 
@@ -933,7 +934,7 @@ http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Perviy_Vegetor
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Tonus
 #EXTINF:-1 tvg-id="tochka-otryva" tvg-logo="http://epg.it999.ru/img2/617.png" group-title="Развлекательные" ,Точка Отрыва
 https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="usadba" tvg-logo="https://iptvx.one/picons/usadba.png" group-title="Развлекательные" ,Усадьба
+#EXTINF:-1 tvg-id="usadba" tvg-logo="https://iptvx.one/picons/usadba.png" group-title="Развлекательные" ,Усадьба    ?
 http://stream.mcquack.net/211/index.m3u8
 
 
@@ -1327,7 +1328,7 @@ http://188.225.31.197/bpk-tv/000008135/tve/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000008488/tve/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Ключ
 https://ucdn.beetv.kz/bpk-tv/000004585/tve/index.m3u8
-#EXTINF:-1,Киноман
+#EXTINF:-1 group-title="Кино и сериалы",Киноман
 https://ucdn.beetv.kz/bpk-tv/000003871/tve/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Кинобоевик HD
 https://ucdn.beetv.kz/bpk-tv/000008490/tve/index.m3u8
@@ -1368,15 +1369,11 @@ https://ucdn.beetv.kz/bpk-tv/000008136/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="star-cinema" tvg-logo="https://iptvx.one/picons/star-cinema.png" group-title="Кино и сериалы (Российские)" ,Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,Viju TV1000 русское
 http://158.101.222.193:88/georgia_play.php?id=tv1000rukino
+
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,TV1000 русское HD beetv
 https://ucdn.beetv.kz/bpk-tv/000003748/tve/index.m3u8
-#EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,Viju TV1000 русское (dmi3y-tv) 
-http://dmi3y-tv.online/hls/CH_TV1000RUSSKOEKINO.m3u8 
-#EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,Viju TV1000 русское HD (dmi3y-tv) 
-http://dmi3y-tv.online/hls/CH_TV1000RUSSKOEKINOHD.m3u8
 
 
 #EXTINF:-1  tvg-id="smotrim-100-gorkogo" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-gorkogo.png" group-title="Кино и сериалы (Российские)",Киностудия Горького (Smotrim)
@@ -1389,8 +1386,7 @@ http://dmi3y-tv.online/hls/smotrim/CH_CLASSICA.m3u8
 
 #EXTINF:-1 tvg-id="Domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино
 https://streaming.thestream.cyou/live/44.m3u8
-#EXTINF:-1 tvg-id="Domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино (dmi3y-tv) 
-http://dmi3y-tv.online/hls/CH_DOMKINO.m3u8
+
 
 #EXTINF:-1 tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино
 https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
@@ -1398,8 +1394,7 @@ https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 https://ucdn.beetv.kz/bpk-tv/000000050/tve/index.m3u8
 #EXTINF:-1 tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино
 http://185.121.1.163:8083/DomKino/index.m3u8
-#EXTINF:-1 tvg-id="domkino-premium" tvg-logo="https://iptvx.one/picons/domkino-premium.png" group-title="Кино и сериалы (Российские)" ,Дом Кино Премиум  (dmi3y-tv) 
-http://dmi3y-tv.online/hls/CH_DOMKINOPREMIUM.m3u8
+
 #EXTINF:-1 tvg-id="domkino-premium" tvg-logo="https://iptvx.one/picons/domkino-premium.png" group-title="Кино и сериалы (Российские)",Дом кино Premium HD beetv
 https://ucdn.beetv.kz/bpk-tv/000002943/tve/index.m3u8
 #EXTINF:-1 tvg-id="dushevnoe" tvg-logo="https://iptvx.one/picons/dushevnoe-hd.png" group-title="Кино и сериалы (Российские)",Душевное HD
@@ -1418,8 +1413,7 @@ https://v2.catcast.tv/content/38720/index.m3u8
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 #EXTINF:-1 tvg-id="kinosezon" tvg-logo="https://iptvx.one/picons/kinosezon.png" group-title="Кино и сериалы (Российские)" ,КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 tvg-id="russkaya-komedia" tvg-logo="https://iptvx.one/picons/russkaya-komedia.png" group-title="Кино и сериалы (Российские)" ,Комедия
-http://176.118.197.101/Komediya/index.m3u8
+ 
 #EXTINF:-1 tvg-id="mir-seriala" tvg-logo="https://iptvx.one/picons/mir-seriala.png" group-title="Кино и сериалы (Российские)" ,Мир Сериала
 http://31.148.48.15:80/Mir_Seriala/index.m3u8
 
@@ -1443,11 +1437,7 @@ https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv2
 https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://iptvx.one/picons/ntv-xit.png" group-title="Кино и сериалы (Российские)" ,НТВ Хит
 http://cdn2.ntv.ru/th_hit/playlist.m3u8
-#EXTINF:-1 tvg-id="patriot" tvg-logo="https://iptvx.one/picons/patriot.png" group-title="Кино и сериалы (Российские)",Патриот
-http://catchup.videoline.ru/asvtv/index.m3u8
 
-#EXTINF:-1 tvg-id="pobeda" tvg-logo="https://iptvx.one/picons/pobeda.png" group-title="Кино и сериалы (Российские)" ,Победа
-https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 #EXTINF:-1 tvg-id="Pobeda" group-title="Кино и сериалы (Российские)" ,Победа SD
 https://streaming.thestream.cyou/live/43.m3u8
 #EXTINF:-1 tvg-id="Pobeda" group-title="Кино и сериалы (Российские)" ,Победа SD beetv
@@ -1458,8 +1448,6 @@ https://ucdn.beetv.kz/bpk-tv/000004534/tve/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы (Российские)" ,Премиум Кино HD
 https://ucdn.beetv.kz/bpk-tv/000008491/tve/index.m3u8
 
-#EXTINF:-1 tvg-id="patriot" tvg-logo="" group-title="Кино и сериалы (Российские)" ,Победа-Патриот
-http://catchup.videoline.ru/asvtv/index.m3u8
 
 #EXTINF:-1 tvg-id="russkaya-komedia" tvg-logo="https://iptvx.one/picons/russkaya-komedia.png" group-title="Кино и сериалы (Российские)",Русская комедия
 
@@ -1589,7 +1577,7 @@ http://dmi3y-tv.online/hls/CH_NATIONALGEOGRAPHICWILD.m3u8
 https://ucdn.beetv.kz/bpk-tv/000000034/tve/index.m3u8
 #EXTINF:-1 group-title="Познавательные" ,Visast History HD beetv 
 https://ucdn.beetv.kz/bpk-tv/000005528/tve/index.m3u8
-#EXTINF:-1, group-title="Познавательные" ,VIASAT Nature HD beetv
+#EXTINF:-1 group-title="Познавательные" ,VIASAT Nature HD beetv
 https://ucdn.beetv.kz/bpk-tv/000006482/tve/index.m3u8
 #EXTINF:-1 group-title="Познавательные" ,Viasat Explore HD beetv
 https://ucdn.beetv.kz/bpk-tv/000004157/tve/index.m3u8
@@ -1653,7 +1641,7 @@ http://45.145.32.13:20440/unikum/index.m3u8?token=test
 http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="Познавательные" ,Моя Планета  (dmi3y-tv) 
 http://dmi3y-tv.online/hls/CH_MOYA_PLANETA.m3u8
-
+ 
 #EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="Познавательные"  ,Моя Планета HD beetv
 https://ucdn.beetv.kz/bpk-tv/000001049/tve/index.m3u8
 
@@ -1665,6 +1653,10 @@ https://vod.tuva.ru/nauka2/index.m3u8
 http://hls127.freeott.top:8080/NAUKA/video.m3u8
 #EXTINF:-1 tvg-id="nauka-20" tvg-logo="https://iptvx.one/picons/nauka-20.png" group-title="Познавательные" ,Наука2.0.
 http://185.46.16.239:8000/Nauka_2.0
+
+#EXTINF:-1  tvg-id="nauka-20" group-title="ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0 (dmi3y-tv)
+http://dmi3y-tv.online/hls/CH_NAUKA20.m3u8
+
 #EXTINF:-1 tvg-id="nauka-20" tvg-logo="https://iptvx.one/picons/nauka-20.png" group-title="Познавательные" ,Наука 
 http://stream.mcquack.net/403/index.m3u8
 #EXTINF:-1 tvg-id="neizvestnaya-planeta" tvg-logo="https://iptvx.one/picons/neizvestnaya-planeta.png" group-title="Познавательные" ,Неизвестная Планета
@@ -2025,7 +2017,7 @@ http://stream.mcquack.net/388/index.m3u8
 
 
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1 , ТВA 07.03.25 iptv.org.ua 
+#EXTINF:-1 group-title="beetv", ТВA 07.03.25 iptv.org.ua 
 https://iptv.org.ua/wp-content/uploads/2022/01/Moyo-slayd33-shou.mp4
 #EXTINF:-1 group-title="beetv",Рен ТВ
 https://ucdn.beetv.kz/bpk-tv/000002472/tve/index.m3u8
@@ -2914,7 +2906,7 @@ http://dmi3y-tv.online/hls/CH_RETROTVHD.m3u8
 #EXTINF:-1 group-title="Dmitry-tv",DAR21
 http://dmi3y-tv.online/hls/CH_DAR21.m3u8
 
-#EXTINF:-1 group-title="Dmitry-tvБеларусь 1 (Беларусь)
+#EXTINF:-1 group-title="Dmitry-tv",Беларусь 1 (Беларусь)
 http://dmi3y-tv.online/hls/blrus/CH_BELARUS1.m3u8
 #EXTINF:-1 group-title="Dmitry-tv",Беларусь 1 HD (Беларусь)
 http://dmi3y-tv.online/hls/blrus/CH_BELARUS1HD.m3u8
@@ -3889,171 +3881,3 @@ http://kinowalk.hopto.org/umelyiretro_live
 #EXTINF:-1 group-title="Кинозалы" tvg-logo="http://kinowalk.hopto.org/static-content/logo/350?unique=2026-07-28+15%3A30%3A52.044357&access_token=f8bb024a-3bb0-432e-a855-32f43147d5c6",Песни о любви
 http://kinowalk.hopto.org/meteor_live
 
-
-
-#EXTINF:-1 group-title="Uplink (VPN)",Кинохит
-https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киноужас
-https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Индийское кино
-https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Кинокомедия
-https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киномикс
-https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Кинопремьера HD
-https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Родное кино
-https://fs.uplink.kz/rodnoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киносемья
-https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киносерия
-https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киносвидание
-https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Мужское кино
-https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Наше новое кино
-https://fs.uplink.kz/nashe_novoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV1000 Кино
-https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV1000 Action
-https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV1000
-https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Техно 24
-https://fs.uplink.kz/tehno_24/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Amedia Hit HD
-https://fs.uplink.kz/amedia_hit_hd/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Amedia Premium HD
-https://fs.uplink.kz/amedia_premium_hd/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Amedia 1
-https://fs.uplink.kz/amedia_1/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Индия
-https://fs.uplink.kz/india/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Дом кино
-https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Дом кино премиум
-https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Домашний
-https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Еврокино
-https://fs.uplink.kz/eurokino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Золотая коллекция
-https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Ностальгия
-https://fs.uplink.kz/nostalgia/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Новое телевидение
-https://fs.uplink.kz/novoe_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Дорама
-https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Start Air
-https://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Start World
-https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV XXI
-https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Перец
-https://fs.uplink.kz/perec/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Иллюзион
-https://fs.uplink.kz/russkiy_illusion/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",СТС
-https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",СТС Love
-https://fs.uplink.kz/sts_love/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Ю
-https://fs.uplink.kz/u/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Время
-https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",КВН ТВ
-https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Телекафе
-https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Точка отрыва
-https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Жара
-https://fs.uplink.kz/zhara/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Живи
-https://fs.uplink.kz/zhivi/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Моя планета
-https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat Explore
-https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat History
-https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat Nature
-https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",National Geographic
-https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Nat Geo Wild
-https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Big planet
-https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Поехали!
-https://fs.uplink.kz/poehali/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Авто 24
-https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Зоопарк
-https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Astana TV
-https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",КТК
-https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",НТК
-https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Atameken Business
-https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",24 KZ
-https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",7 канал (Казахстан)
-https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Abai TV
-https://fs.uplink.kz/abai_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Almaty TV
-https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Habar
-https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Qazaqstan KZ
-https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Turan TV
-https://fs.uplink.kz/turan_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Balapan
-https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Европа плюс ТВ
-https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",В гостях у сказки
-https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Baby time
-https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Лапки Live
-https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",СТС Kids
-https://fs.uplink.kz/sts_kids/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Da Vinci
-https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Карусель
-https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",О!
-https://fs.uplink.kz/o/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Бобёр
-https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Мульт
-https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Мультиландия
-https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",KHL Prime
-https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",KHL
-https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Матч ТВ
-https://fs.uplink.kz/match/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Матч! Планета
-https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat Sports
-https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",MMA-TV
-https://fs.uplink.kz/mma/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Etreme sports
-https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Qazsport HD
-https://fs.uplink.kz/qazsport_hd/mono.m3u8?token=onlinetv2
