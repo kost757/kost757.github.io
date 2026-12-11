@@ -1425,7 +1425,7 @@ http://31.148.48.15:80/Mir_Seriala/index.m3u8
 
 #EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино и сериалы (Российские)" ,Мосфильм. Золотая коллекция
 http://185.121.1.163:8083/Mosfilm/index.m3u8
-#EXTINF:-1 tvg-id="mosfilm-int" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино и сериалы (Российские)",Мосфильм. Золотая коллекция Int beetv (+2)
+#EXTINF:-1 tvg-id="mosfilm-int" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино и сериалы (Российские)",Мосфильм. Золотая коллекция Int (beetv) (+1)
 https://ucdn.beetv.kz/bpk-tv/000006365/tve/index.m3u8
 #EXTINF:-1  tvg-id="mosfilm" group-title="Кино и сериалы (Российские)" tvg-logo="https://iptvx.one/picons/mosfilm.png",Мосфильм. Золотая коллекция.
 http://178.134.1.158:8081/mosfilm/index.m3u8
