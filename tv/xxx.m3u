@@ -1,0 +1,118 @@
+
+
+
+#EXTM3U url-tvg="https://iptvx.one/epg/epg_lite.xml.gz; http://gabbarit.drm-play.com/epg_1.xml.gz;  http://gabbarit.epg.one/epg_1.xml.gz; http://iptvx.one/epg/epg.xml.gz"
+
+#EXTM3U x-tvg-url="https://iptvx.one/epg/epg_lite.xml.gz; http://gabbarit.drm-play.com/epg_1.xml.gz"
+
+
+#PLAYLIST:experimental
+
+
+#EXTM3U
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН-xxx-.12.12.26 02:20" ,ОБН-xxx-.12.12.26 02:20
+https://cdn.ntv.ru/vitrina/index.m3u8
+
+
+
+ 
+
+
+#EXTINF:-1 tvg-id="NTVVitrina.ru@SD"  group-title="Общественные"  ,Витрина
+https://cdn.ntv.ru/vitrina/index.m3u8
+#EXTINF:-1 tvg-id="CineMan ExExEx HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/CineMan%20ExExEx.png" catchup-days="0", CineMan ExExEx HD
+http://live.uspeh-bil.ru/8868/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="CineMan ExExExTWO HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/CineMan%20ExExEx%20TWO.png" catchup-days="0", CineMan ExExExTWO HD
+http://live.uspeh-bil.ru/8869/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="BCU Charm HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/BCU%20Charm%20HD.png" catchup-days="0", BCU Charm HD
+http://live.uspeh-bil.ru/8978/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Шёлк" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A8%D1%91%D0%BB%D0%BA.png" catchup-days="0", Шёлк
+http://live.uspeh-bil.ru/8129/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Brazzers TV Europe" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Brazzers%20HD.png" catchup-days="0", Brazzers TV Europe
+http://live.uspeh-bil.ru/8131/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Русская ночь" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%9D%D0%BE%D1%87%D1%8C.png" catchup-days="0", Русская ночь
+http://live.uspeh-bil.ru/8191/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Playboy TV" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Playboy%20Plus.png" catchup-days="0", Playboy TV
+http://live.uspeh-bil.ru/8193/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Private HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Private%20HD.png" catchup-days="0", Private HD
+http://live.uspeh-bil.ru/8203/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Penthouse Gold HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Penthouse%20Gold%20HD.png" catchup-days="0", Penthouse Gold HD
+http://live.uspeh-bil.ru/8342/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Penthouse Reality TV" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Penthouse%20Reality%20TV%20FHD.png" catchup-days="0", Penthouse Reality TV
+http://live.uspeh-bil.ru/9248/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Dorcel TV" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/DORCEL%20TV%20FHD.png" catchup-days="0", Dorcel TV
+http://live.uspeh-bil.ru/9235/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="ОХ-АХ HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9E%D0%A5-%D0%90%D0%A5%20HD.png" catchup-days="0", ОХ-АХ HD
+http://live.uspeh-bil.ru/9250/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Redlight HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Redlight%20HD%20orig.png" catchup-days="0", Redlight HD
+http://live.uspeh-bil.ru/9247/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Babes TV HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Babes%20TV%20HD.png" catchup-days="0", Babes TV HD
+http://live.uspeh-bil.ru/9252/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Шалун" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/shalun.png" catchup-days="0", Шалун
+http://live.uspeh-bil.ru/8343/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Blue Hustler" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Blue%20Hustler.png" catchup-days="0", Blue Hustler
+http://live.uspeh-bil.ru/8405/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Vivid Red HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Vivid%20Red%20HD.png" catchup-days="0", Vivid Red HD
+http://live.uspeh-bil.ru/8374/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Red Lips HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Red%20Lips.png" catchup-days="0", Red Lips HD
+http://live.uspeh-bil.ru/8030/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Barely Legal" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Barely%20Legal%20TV.png" catchup-days="0", Barely Legal
+http://live.uspeh-bil.ru/8413/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Exxxotica HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/EXXXOTICA%20HD%20orig.png" catchup-days="0", Exxxotica HD
+http://live.uspeh-bil.ru/8414/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Eroxxx HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Eroxxx%20HD.png" catchup-days="0", Eroxxx HD
+http://live.uspeh-bil.ru/8415/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Hustler HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Hustler%20HD%20Europe.png" catchup-days="0", Hustler HD
+http://live.uspeh-bil.ru/8128/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="FrenchLover" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/FrenchLover.png" catchup-days="0", FrenchLover
+http://live.uspeh-bil.ru/8393/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Milf HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Milf HD
+http://live.uspeh-bil.ru/9255/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Blowjob HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Blowjob HD
+http://live.uspeh-bil.ru/9264/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Big Dick HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Big Dick HD
+http://live.uspeh-bil.ru/9256/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Big Tits HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Big Tits HD
+http://live.uspeh-bil.ru/9257/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Fetish HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Fetish HD
+http://live.uspeh-bil.ru/9258/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Pornstar HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Pornstar HD
+http://live.uspeh-bil.ru/9259/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Big Ass HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Big Ass HD
+http://live.uspeh-bil.ru/9260/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Interracial HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Interracial HD
+http://live.uspeh-bil.ru/9261/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Latina HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Latina HD
+http://live.uspeh-bil.ru/9262/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV POV HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV POV HD
+http://live.uspeh-bil.ru/9263/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Teen HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Teen HD
+http://live.uspeh-bil.ru/9265/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Hardcore HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Hardcore HD
+http://live.uspeh-bil.ru/9266/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Cuckold HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Cuckold HD
+http://live.uspeh-bil.ru/9267/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Threesome HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Threesome HD
+http://live.uspeh-bil.ru/9268/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Russian HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Russian HD
+http://live.uspeh-bil.ru/9269/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Lesbian HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Lesbian HD
+http://live.uspeh-bil.ru/9270/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Rough HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Rough HD
+http://live.uspeh-bil.ru/9271/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Gangbang HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Gangbang HD
+http://live.uspeh-bil.ru/9272/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Anal HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Anal HD
+http://live.uspeh-bil.ru/9273/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Compilation HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Compilation HD
+http://live.uspeh-bil.ru/9274/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Brunette HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Brunette HD
+http://live.uspeh-bil.ru/9275/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Blonde HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Blonde HD
+http://live.uspeh-bil.ru/9276/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Gay HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Gay HD
+http://live.uspeh-bil.ru/9277/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="Adult TV Asian HD" group-title="XXX"  tvg-logo="https://icon.uspeh-bil.ru/icon/Adult%20TV%20(18+).png" catchup-days="0", Adult TV Asian HD
+http://live.uspeh-bil.ru/9278/video.m3u8?token=uNqeXz3NLQ9iP8qy
+#EXTINF:-1 tvg-id="ТВ Центр (+4)" group-title="Информационные"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A2%D0%92%D0%A6%20%2B4.png" catchup-days="0", ТВ Центр (+4)
+http://live.uspeh-bil.ru/9470/video.m3u8?token=uNqeXz3NLQ9iP8qy
