@@ -44,10 +44,6 @@ https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="Развлекательные",tvg-id="360.ru@SD",360° (1080p)
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",tvg-id="360News.ru@SD",360° Новости (1080p)
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 
 
 
@@ -595,7 +591,7 @@ http://sirius.greenhosting.ru/MultimaniaRu/tracks-v1a1/mono.m3u8
 http://sirius.greenhosting.ru/PingvinRu/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="radost-moya" tvg-logo="https://iptvx.one/picons/radost-moya.png" group-title="Детские" ,Радость моя
 https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-#EXTINF:-1 tvg-id="smotrim-100-detskoe" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-detskoe.png" group-title="Кино и сериалы (Российские)" ,Детское (Smotrim)
+#EXTINF:-1 tvg-id="smotrim-100-detskoe" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-detskoe.png" group-title="Детские" ,Детское (Smotrim)
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 #
 #EXTINF:-1 tvg-id="sts-kids-hd" tvg-logo="https://iptvx.one/picons/sts-kids-hd.png" group-title="Детские" ,СТС Kids
@@ -922,6 +918,11 @@ https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=LM
 
 #EXTINF:-1 tvg-id="zagorodny-int" tvg-logo="https://iptvx.one/picons/zagorodny-int.png" group-title="Развлекательные",Загородный  Int(Rutube)  TEST
 https://salam-kz-nls-65.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/M_pBmE3DLcD-ioZAGKMwew/stream/genetta-402.ntv.rutube.ru/cGQGkNSd1rsKZGZpPrNdbA/1797628351/406973c72e9d0449feef05ef7811ad01/360p_stream.m3u8
+
+#EXTINF:-1 group-title="Развлекательные" tvg-id="360.ru@SD",360° (1080p)
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-id="360News.ru@SD",360° Новости (1080p)
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://only4.tv/ch/8903.png" group-title="Развлекательные" ,Кулинар ТВ
@@ -1377,6 +1378,12 @@ https://ucdn.beetv.kz/bpk-tv/000008136/tve/index.m3u8
 
 
 
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="star-cinema" tvg-logo="https://iptvx.one/picons/star-cinema.png" group-title="Кино и сериалы (Российские)" ,Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 
@@ -1433,7 +1440,7 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000006365/tve/index.m3u8
 #EXTINF:-1  tvg-id="mosfilm" group-title="Кино и сериалы (Российские)" tvg-logo="https://iptvx.one/picons/mosfilm.png",Мосфильм. Золотая коллекция.
 http://178.134.1.158:8081/mosfilm/index.m3u8
-#EXTINF:-1  tvg-id="mosfilm" group-title="Кино и сериалы (Российские)" tvg-logo="https://iptvx.one/picons/mosfilm.png",Мосфильм. Золотая коллекция..
+#EXTINF:-1  tvg-id="mosfilm" group-title="Кино и сериалы (Российские)" tvg-logo="https://iptvx.one/picons/mosfilm.png",Мосфильм. Золотая коллекция..?
 http://195.64.140.147:10078/78
 #EXTINF:-1  tvg-id="mosfilm" group-title="Кино и сериалы (Российские)" tvg-logo="https://iptvx.one/picons/mosfilm.png",Мосфильм. Золотая коллекция...
 https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv2
