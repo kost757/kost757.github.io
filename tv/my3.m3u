@@ -54,6 +54,12 @@ https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://streaming.televizor-24-tochka.ru/live/4.m3u8
+#EXTINF:-1 tvg-id="pervy"  tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,Первый канал SD (rutube) test
+https://salam-kz-nls-65.rtbcdn.ru/dive/river-3-3123.rtbcdn.ru/1fZQ_Vm9LIOi4utsAp6gfg/stream/genetta-311.m9.rutube.ru/bcxyOEPk6P1MJkSA3xsTew/1797959215/c58f502c7bb34a8fcdd976b221fca292/360p_stream.m3u8
+
+#EXTINF:-1 tvg-id="pervy"  tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,Первый канал SD (russian-tv.com) test
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-3k_v5.m3u8
+
 #EXTINF:-1 tvg-id="ChannelOne.ru@Europe" tvg-logo="https://iptvx.one/picons/pervy.png"  group-title="Общественные" ,Первый канал Европа
 https://streaming.thestream.cyou/live/210.m3u8
 
@@ -848,8 +854,11 @@ http://158.101.222.193:88/georgia_play.php?id=ctctv
 
 #EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные",СТС International (beetv)
 https://ucdn.beetv.kz/bpk-tv/000000428/tve/index.m3u8
-#EXTINF:-1 tvg-id="sts" group-title="Развлекательные",СТС int. (uplink)
-https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv2
+
+
+#EXTINF:-1 tvg-id="sts" tvg-logo="https://iptvx.one/picons/sts.png" group-title="Развлекательные" ,СТС (russian-tv.com) test
+https://streaming.thestream.cyou/live/296-req_offset_28000000-req_window_0-3k_v5.m3u8
+
 #EXTINF:-1 tvg-id="СТС Love" group-title="Развлекательные",СТС Love(uplink)
 https://fs.uplink.kz/sts_love/mono.m3u8?token=onlinetv2
 
