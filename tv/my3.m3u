@@ -10,7 +10,7 @@
 
 
 #EXTM3U
-#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН-3-.12.12.26 02:20" ,ОБН-3-.12.12.26 02:20
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН-3-.15.12.26 19:40" ,ОБН-mu3-.15.12.26 19:40 токен12.12.26
 https://cdn.ntv.ru/vitrina/index.m3u8
 
 == Новый плей лист по токену начинается со строки 3000
@@ -133,6 +133,8 @@ https://streaming.televizor-24-tochka.ru/live/8.m3u8
 https://streaming.televizor-24-tochka.ru/live/13.m3u8
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://iptvx.one/picons/tvcentr.png" group-title="Общественные" ,ТВ Центр
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://iptvx.one/picons/tvcentr.png" group-title="Общественные" ,ТВ Центр (beetv)
+https://ucdn.beetv.kz/bpk-tv/000000112/tve/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/18.png" group-title="Общественные" ,Рен ТВ Int beetv
@@ -173,8 +175,10 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://streaming.televizor-24-tochka.ru/live/22.m3u8
-#EXTINF:-1 tvg-id="Mir.ru@Kazakhstan" tvg-id="mir-pl2" tvg-name="Mir Kazakhstan (576p)" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Общественные" tvg-country="RU", Mir Kazakhstan (576p)
+#EXTINF:-1 tvg-id="mir-kz" tvg-id="mir-pl2" tvg-name="Mir Kazakhstan (576p)" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Общественные" tvg-country="RU", Mir Kazakhstan (576p)
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
+#EXTINF:-1 tvg-id="mir-kz" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Общественные" tvg-country="RU", Mir Kazakhstan (beeetv)
+https://ucdn.beetv.kz/bpk-tv/000002555/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="cctv-ru" tvg-logo="https://iptvx.one/picons/cctv-ru.png" group-title="Общественные" ,CGTN Русский HD
 http://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
@@ -209,6 +213,10 @@ https://cdn.ntv.ru/th_pravo/playlist.m3u8
 https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv-style" group-title="Общественные" ,НТВ Стиль (576p)
 https://cdn.ntv.ru/th_style/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ntv-style" group-title="Общественные" ,НТВ Стиль (beetv)
+https://ucdn.beetv.kz/bpk-tv/000002761/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="ntv-xit" group-title="Общественные" ,НТВ Хит (576p)
 https://cdn.ntv.ru/th_hit/playlist.m3u8
 
@@ -350,38 +358,46 @@ http://dmi3y-tv.online/hls/T2/CH_MIR_7.m3u8
 
 
 
-#EXTINF:-1 tvg-id="euronews" tvg-logo="https://iptvx.one/picons/euronews.png" group-title="Информационные",EURONEWS [RU]  (dmi3y-tv) 
+#EXTINF:-1 tvg-id="euronews" tvg-logo="https://iptvx.one/picons/euronews.png" group-title="Новостные",EURONEWS [RU]  (dmi3y-tv) 
 http://dmi3y-tv.online/hls/CH_EURONEWS_RU.m3u8
-#EXTINF:-1 tvg-id="belarus24" tvg-logo="https://iptvx.one/picons/belarus24.png" group-title="Информационные",Беларусь 24 HD
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="vmeste-rf" tvg-logo="https://iptvx.one/picons/vmeste-rf.png" group-title="Информационные",ВМЕСТЕ:РФ HD
-https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="krik-tv" tvg-logo="https://iptvx.one/picons/krik-tv.png" group-title="Информационные" ,Крик ТВ HD
 
-#EXTINF:-1 tvg-id="mir-24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="Информационные" ,Мир 24 HD
+#EXTINF:-1 tvg-id="euronews" tvg-logo="https://iptvx.one/picons/euronews.png" group-title="Новостные",EURONEWS [RU]  (beetv) 
+https://ucdn.beetv.kz/bpk-tv/000000025/tve/index.m3u8
+
+#EXTINF:-1 tvg-id="belarus24" tvg-logo="https://iptvx.one/picons/belarus24.png" group-title="Новостные",Беларусь 24 HD
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="vmeste-rf" tvg-logo="https://iptvx.one/picons/vmeste-rf.png" group-title="Новостные",ВМЕСТЕ:РФ HD
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="krik-tv" tvg-logo="https://iptvx.one/picons/krik-tv.png" group-title="Новостные" ,Крик ТВ HD
+
+#EXTINF:-1 tvg-id="mir-24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="Новостные" ,Мир 24 HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="pervy-info-by" tvg-logo="https://iptvx.one/picons/pervy-info-by.png" group-title="Информационные",Первый информационный HD
+
+#EXTINF:-1 tvg-id="mir-24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="Новостные" ,Мир 24 (beeetv)
+https://ucdn.beetv.kz/bpk-tv/000002557/tve/index.m3u8
+
+#EXTINF:-1 tvg-id="pervy-info-by" tvg-logo="https://iptvx.one/picons/pervy-info-by.png" group-title="Новостные",Первый информационный HD
 https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_w868240704_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-id="pro-business" tvg-logo="https://iptvx.one/picons/pro-business.png" group-title="Информационные",Про бизнес
+#EXTINF:-1 tvg-id="pro-business" tvg-logo="https://iptvx.one/picons/pro-business.png" group-title="Новостные",Про бизнес
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="rbk" tvg-logo="https://iptvx.one/picons/rbk.png" group-title="Информационные" ,РБК HD
+#EXTINF:-1 tvg-id="rbk" tvg-logo="https://iptvx.one/picons/rbk.png" group-title="Новостные" ,РБК HD
 http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
-#EXTINF:-1  tvg-id="rbk" tvg-logo="https://iptvx.one/picons/rbk.png" group-title="Информационные",РБК
+#EXTINF:-1  tvg-id="rbk" tvg-logo="https://iptvx.one/picons/rbk.png" group-title="Новостные",РБК
 http://dmi3y-tv.online/hls/CH_RBK.m3u8
-#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://iptvx.one/picons/rossia-24.png" group-title="Информационные" ,Россия 24 HD
+#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://iptvx.one/picons/rossia-24.png" group-title="Новостные" ,Россия 24 HD
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/720p.m3u8
-#EXTINF:-1  tvg-id="rossia-24" group-title="Информационные",Россия 24  (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia-24" group-title="Новостные",Россия 24  (dmi3y-tv)
 http://dmi3y-tv.online/hls/T2/CH_RUSSIA24.m3u8
-#EXTINF:-1  tvg-id="rossia-24" group-title="Информационные",Россия 24 HD (dmi3y-tv)
+#EXTINF:-1  tvg-id="rossia-24" group-title="Новостные",Россия 24 HD (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24HD.m3u8
-#EXTINF:-1  tvg-id="rossia-24" group-title="Информационные",Россия 24 International
+#EXTINF:-1  tvg-id="rossia-24" group-title="Новостные",Россия 24 International
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
 
-#EXTINF:-1 tvg-id="solovjinypomiot" tvg-logo="https://iptvx.one/picons/solovjinypomiot.png" group-title="Информационные" ,Соловьев.Live HD
+#EXTINF:-1 tvg-id="solovjinypomiot" tvg-logo="https://iptvx.one/picons/solovjinypomiot.png" group-title="Новостные" ,Соловьев.Live HD
 https://player.smotrim.ru/iframe/stream/live_id/985d5c7b-9727-4942-a4ba-a6e852caf0c1
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/TASS_Logo_(Cyrillic)_2017.svg/1200px-TASS_Logo_(Cyrillic)_2017.svg.png" group-title="Информационные" ,ТАСС
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/TASS_Logo_(Cyrillic)_2017.svg/1200px-TASS_Logo_(Cyrillic)_2017.svg.png" group-title="Новостные" ,ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SolovyovLive.ru@SD" group-title="Информационные" ,Соловьев LIVE
+#EXTINF:-1 tvg-id="SolovyovLive.ru@SD" group-title="Новостные" ,Соловьев LIVE
 https://player.smotrim.ru/iframe/stream/live_id/985d5c7b-9727-4942-a4ba-a6e852caf0c1
 
 
@@ -656,7 +672,7 @@ http://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/kultura-hd/index.m3u8
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAK.m3u8
 #EXTINF:-1  tvg-id="kultura"  group-title="Культура",Россия К HD (dmi3y-tv)
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAKHD.m3u8 
-#EXTINF:-1 tvg-id="teatr" tvg-logo="https://iptvx.one/picons/teatr.png" group-title="Развлекательные" ,Театр
+#EXTINF:-1 tvg-id="teatr" tvg-logo="https://iptvx.one/picons/teatr.png" group-title="Культура" ,Театр
 http://195.26.83.96:7005/play/16/index.m3u8
 #EXTINF:-1 tvg-id="kultura" group-title="Культура" ,Россия К (1080p)
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
@@ -753,7 +769,8 @@ http://195.64.140.147:10029/29
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
 
-
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/beetv-oir.png"  group-title="Развлекательные"  tvg-id="beetv-oir", BeeTV Орел и Решка
+https://ucdn.beetv.kz/bpk-tv/000009427/tve/index.m3u8
  
  
 #EXTINF:-1 tvg-id="nostalgia" group-title="Развлекательные" tvg-logo="http://rafail1982.uz/logo/Ностальгия.png",Ностальгия.
@@ -788,10 +805,17 @@ https://cdn4.skygo.mn/live/disk1/Domashni/HLSv3-FTA/Domashni.m3u8
 http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8
 #EXTINF:-1 tvg-id="kluch" tvg-logo="https://iptvx.one/picons/kluch.png" group-title="Развлекательные" ,Ключ
 http://188.225.31.197/bpk-tv/000004585/tve/index.m3u8
+
+#EXTINF:-1 tvg-id="kluch" tvg-logo="https://iptvx.one/picons/kluch.png" group-title="Развлекательные" ,Ключ (beetv)
+https://ucdn.beetv.kz/bpk-tv/000009017/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="https://iptvx.one/picons/ntv-pravo.png" group-title="Развлекательные",НТВ Право
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
 #EXTINF:-1 tvg-id="perec-int" tvg-logo="https://iptvx.one/picons/perec.png" group-title="Развлекательные" ,Перец
 https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
+#EXTINF:-1 tvg-id="perec-int" tvg-logo="https://iptvx.one/picons/perec.png" group-title="Развлекательные" ,Перец (beetv)
+https://ucdn.beetv.kz/bpk-tv/000001248/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="prodvizhenie" tvg-logo="https://iptvx.one/picons/prodvizhenie.png" group-title="Развлекательные",Продвижение
 http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 #EXTINF:-1 tvg-id="piatnica" tvg-logo="https://iptvx.one/picons/piatnica.png" group-title="Развлекательные" ,Пятница!
@@ -802,7 +826,6 @@ https://cdn4.skygo.mn/live/disk1/Friday/HLSv3-FTA/Friday.m3u8
 #EXTINF:-1 tvg-id="sts" tvg-logo="https://iptvx.one/picons/sts.png" group-title="Развлекательные" ,СТС
 #EXTVLCOPT:http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"
 http://31.131.141.195:8000/play/2030/index.m3u8
-
 
 #EXTINF:-1 tvg-id="sts" tvg-logo="https://iptvx.one/picons/sts.png" group-title="Развлекательные" ,СТС STS
 #EXTVLCOPT:http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"
@@ -823,7 +846,7 @@ https://streaming.televizor-24-tochka.ru/live/296.m3u8
 #EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные" ,СТС Int.
 http://158.101.222.193:88/georgia_play.php?id=ctctv
 
-#EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные",СТС International beetv
+#EXTINF:-1 tvg-id="sts-int" tvg-logo="https://iptvx.one/picons/sts-int.png" group-title="Развлекательные",СТС International (beetv)
 https://ucdn.beetv.kz/bpk-tv/000000428/tve/index.m3u8
 #EXTINF:-1 tvg-id="sts" group-title="Развлекательные",СТС int. (uplink)
 https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv2
@@ -835,6 +858,8 @@ http://31.210.208.171:8080/sarafan/index.m3u8?token=+W2MSER
 #EXTINF:-1 tvg-id="super" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="Развлекательные" ,Суббота
 #EXTVLCOPT:http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"
 http://195.26.83.96:7013/play/a00e/index.m3u8
+#EXTINF:-1 tvg-id="anekdottv" tvg-logo="https://epg.iptvx.one/picons/anekdottv.png" group-title="Развлекательные" ,Анекдот ТВ (beeetv)
+https://ucdn.beetv.kz/bpk-tv/000001921/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="tvoyo-tv-hd" tvg-logo="https://iptvx.one/picons/tvoyo-tv-hd.png" group-title="Развлекательные" ,Твоё ТВ HD
 http://tvoetv.space:8080/tvoetv/index.m3u8
@@ -873,8 +898,6 @@ http://5.188.221.43:8080/play/che
 http://cdn-01.bonus-tv.ru/u/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="sochi-live" tvg-logo="https://iptvx.one/picons/sochi-live.png" group-title="Развлекательные" ,Sochi Live
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
-#EXTINF:-1 tvg-id="nasha-sibir" tvg-logo="https://iptvx.one/picons/nasha-sibir.png" group-title="Развлекательные" ,Наша Сибирь
-https://stream8.cinerama.uz/1424/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="appetitny" tvg-logo="https://iptvx.one/picons/appetitny.png" group-title="Развлекательные",Аппетитный
 
@@ -894,8 +917,7 @@ https://ucdn.beetv.kz/bpk-tv/000001377/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="doktor" tvg-logo="https://iptvx.one/picons/doktor.png" group-title="Развлекательные" ,Доктор
 http://45.11.139.43:8555/doctor/index.m3u8
-#EXTINF:-1 tvg-id="domashnie-zhivotnye" tvg-logo="http://epg.it999.ru/img2/520.png" group-title="Развлекательные" ,Домашние Животные
-https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="drive" tvg-logo="https://iptvx.one/picons/drive.png" group-title="Развлекательные" ,Драйв
 http://193.25.8.59:8000/drive
 #EXTINF:-1 tvg-id="eda" tvg-logo="https://iptvx.one/picons/eda.png" group-title="Развлекательные" ,Еда
@@ -931,24 +953,25 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/play
 http://158.101.222.193:88/georgia_play.php?id=muzhskoy
 #EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://iptvx.one/picons/ntv-style.png" group-title="Развлекательные" ,НТВ Стиль
 http://cdn2.ntv.ru/th_style/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://iptvx.one/picons/ntv-style.png" group-title="Развлекательные" ,НТВ Стиль (beetv)
+https://ucdn.beetv.kz/bpk-tv/000002761/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="nasha-tema" tvg-logo="http://epg.it999.ru/img2/2433.png" group-title="Развлекательные" ,Наша Тема
 http://31.210.208.171:8080/nasha_tema/index.m3u8?token=+W2MSER
 #EXTINF:-1 tvg-id="oruzhie" tvg-logo="https://iptvx.one/picons/oruzhie.png" group-title="Развлекательные" ,Оружие
 http://158.101.222.193:88/georgia_play.php?id=oruzhie
 #EXTINF:-1 tvg-id="oruzhie" tvg-logo="https://iptvx.one/picons/oruzhie.png" group-title="Развлекательные"  ,Оружие beetv
 https://ucdn.beetv.kz/bpk-tv/000000308/tve/index.m3u8
-#EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-logo="https://iptvx.one/picons/oxota-i-rybalka.png" group-title="Развлекательные" ,Охота и рыбалка
-https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov" tvg-logo="https://iptvx.one/picons/oxotnik-i-rybolov.png" group-title="Развлекательные", Охотник и рыболов
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
-#EXTINF:-1 tvg-id="oxotnik-i-rybolov-hd" tvg-logo="https://iptvx.one/picons/oxotnik-i-rybolov-hd.png" group-title="Развлекательные", Охотник и рыболов HD
-https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="pervy-vegetariansky" tvg-logo="https://iptvx.one/picons/pervy-vegetariansky.png" group-title="Развлекательные",Первый вегетарианский
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Perviy_Vegetor
 #EXTINF:-1 tvg-id="tonus-tv" tvg-logo="https://iptvx.one/picons/tonus-tv.png" group-title="Развлекательные",Тонус
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Tonus
-#EXTINF:-1 tvg-id="tochka-otryva" tvg-logo="http://epg.it999.ru/img2/617.png" group-title="Развлекательные" ,Точка Отрыва
-https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="usadba" tvg-logo="https://iptvx.one/picons/usadba.png" group-title="Развлекательные" ,Усадьба
 http://stream.mcquack.net/211/index.m3u8
 
@@ -1163,12 +1186,10 @@ http://dmi3y-tv.online/hls/smotrim/CH_RADIO_ROSSII.m3u8
 
 #EXTINF:-1 group-title="Кино и сериалы",Жизнь и кино (Rutube)
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
-#EXTINF:-1 group-title="Кино и сериалы",Кинопремьера HD
-https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 group-title="Кино и сериалы",Кинопремьера HD
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы",Кинохит
-https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 group-title="Кино и сериалы",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Киномикс
@@ -1247,8 +1268,7 @@ http://188.225.31.197/bpk-tv/000004466/tve/index.m3u8
 http://185.164.82.18:9010/ykMHqK_Fox
 #EXTINF:-1 tvg-id="foxlife" tvg-logo="https://iptvx.one/picons/foxlife.png" group-title="Кино и сериалы" ,Fx Life
 http://188.225.31.197/bpk-tv/000004471/tve/index.m3u8
-#EXTINF:-1 tvg-id="hollywood" tvg-logo="https://iptvx.one/picons/hollywood.png" group-title="Кино и сериалы" ,HollywooD
-https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="hollywood-hd" tvg-logo="https://iptvx.one/picons/hollywood-hd.png" group-title="Кино и сериалы" ,HollywooD HD
 http://5.188.159.128:8070/HOLLYWOOD_HD/index.m3u8
 #EXTINF:-1 tvg-id="horrortv" tvg-logo="https://iptvx.one/picons/hustler-tv.png" group-title="Кино и сериалы" ,Horror TV
@@ -1389,9 +1409,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,Viju TV1000 русское
 http://158.101.222.193:88/georgia_play.php?id=tv1000rukino
-#EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,TV1000 русское HD beetv
+#EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы (Российские)" ,TV1000 русское HD (beetv)
 https://ucdn.beetv.kz/bpk-tv/000003748/tve/index.m3u8
-
+#EXTINF:-1 tvg-id="vremia" tvg-logo="https://epg.iptvx.one/picons/vremia.png" group-title="Кино и сериалы (Российские)" ,Время (beetv)
+https://ucdn.beetv.kz/bpk-tv/000000205/tve/index.m3u8
 
 #EXTINF:-1  tvg-id="smotrim-100-gorkogo" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-gorkogo.png" group-title="Кино и сериалы (Российские)",Киностудия Горького (Smotrim)
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
@@ -1405,9 +1426,7 @@ http://dmi3y-tv.online/hls/smotrim/CH_CLASSICA.m3u8
 https://streaming.thestream.cyou/live/44.m3u8
 
 
-#EXTINF:-1 tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино
-https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
-#EXTINF:-1tvg-id="Дом кино Int." tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)",Дом кино Int beetv
+#EXTINF:-1tvg-id="Дом кино Int." tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)",Дом кино Int (beetv)
 https://ucdn.beetv.kz/bpk-tv/000000050/tve/index.m3u8
 #EXTINF:-1 tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы (Российские)" ,Дом Кино
 http://185.121.1.163:8083/DomKino/index.m3u8
@@ -1418,10 +1437,6 @@ https://ucdn.beetv.kz/bpk-tv/000002943/tve/index.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-muzhskoe" group-title="Кино и сериалы (Российские)",СМОТРИМ 100% МУЖСКОЕ (dmi3y-tv) 
 http://dmi3y-tv.online/hls/smotrim/CH_MUZHSKOE.m3u8
 
-#EXTINF:-1 tvg-id="russky-roman" group-title="Кино и сериалы (Российские)",Русский роман
-http://dmi3y-tv.online/hls/CH_RUSSKIY_ROMAN.m3u8
-#EXTINF:-1 tvg-id="russky-roman" group-title="Кино и сериалы (Российские)",Русский роман.
-http://s7.merlive.am/ruskiroman/index.m3u8
 #EXTINF:-1 tvg-id="kino1int-tviksel" tvg-logo="https://iptvx.one/picons/kino1int-tviksel.png" group-title="Кино и сериалы (Российские)" ,Кино 1 Int.
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="detkinoint-tviksel" tvg-logo="https://iptvx.one/picons/detkinoint-tviksel.png" group-title="Кино и сериалы (Российские)" ,Детское кино Int.
@@ -1457,7 +1472,7 @@ http://cdn2.ntv.ru/th_hit/playlist.m3u8
  
 #EXTINF:-1 tvg-id="Pobeda" group-title="Кино и сериалы (Российские)" ,Победа SD
 https://streaming.thestream.cyou/live/43.m3u8
-#EXTINF:-1 tvg-id="Pobeda" group-title="Кино и сериалы (Российские)" ,Победа SD beetv
+#EXTINF:-1 tvg-id="Pobeda" group-title="Кино и сериалы (Российские)" ,Победа SD (beetv)
 https://ucdn.beetv.kz/bpk-tv/000004534/tve/index.m3u8
 
 
@@ -1477,8 +1492,19 @@ http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="russky-illuzion" tvg-logo="https://iptvx.one/picons/russky-illuzion.png" group-title="Кино и сериалы (Российские)" ,Русский Иллюзион
 http://158.101.222.193:88/georgia_play.php?id=rusilluzion
+
+#EXTINF:-1 tvg-id="russky-illuzion" tvg-logo="https://iptvx.one/picons/russky-illuzion.png" group-title="Кино и сериалы (Российские)" ,Русский Иллюзион (beetv)
+https://ucdn.beetv.kz/bpk-tv/000004582/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="russky-roman" tvg-logo="https://iptvx.one/picons/russky-roman.png" group-title="Кино и сериалы (Российские)" ,Русский роман
 http://vod.tuva.ru/rusroman/index.m3u8
+
+#EXTINF:-1 tvg-id="russky-roman" group-title="Кино и сериалы (Российские)",Русский роман
+http://dmi3y-tv.online/hls/CH_RUSSKIY_ROMAN.m3u8
+#EXTINF:-1 tvg-id="russky-roman" group-title="Кино и сериалы (Российские)",Русский роман.
+http://s7.merlive.am/ruskiroman/index.m3u8
+
+
 #EXTINF:-1 tvg-id="sov-kinklass-hd" tvg-logo="https://iptvx.one/picons/sov-kinklass-hd.png" group-title="Кино и сериалы (Российские)" ,Советская киноклассика
 #EXTINF:-1 tvg-id="sovkino" tvg-logo="https://iptvx.one/picons/sovkino.png" group-title="Кино и сериалы (Российские)" ,Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
@@ -1539,13 +1565,12 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v
 
 #EXTINF:-1 tvg-id="Da Vinci" tvg-logo="https://iptvx.one/picons/da-vinci.png" group-title="Познавательные" ,Da Vinci
 https://liveovh011.cda.pl/2SHZi_SkX4h0MDflza1PPw/1753748478/3480440/enc109/davincihdraw/davincihdraw.m3u8
-#EXTINF:-1 tvg-id="Da Vinci" tvg-logo="https://iptvx.one/picons/da-vinci.png" group-title="Познавательные"  ,Da Vinci beetv
+#EXTINF:-1 tvg-id="Da Vinci" tvg-logo="https://iptvx.one/picons/da-vinci.png" group-title="Познавательные"  ,Da Vinci (beetv)
 https://ucdn.beetv.kz/bpk-tv/000000333/tve/index.m3u8
 #EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="Познавательные" ,Discovery HD
 http://5.188.159.128:8070/DiscoveryChannel/index.m3u8
 
-#EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="Познавательные" ,Discovery.
-https://stream8.cinerama.uz/1039/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="Познавательные" ,Discovery Channel  HD
 https://ucdn.beetv.kz/bpk-tv/000001496/tve/index.m3u8
 
@@ -1554,6 +1579,11 @@ http://stream.mcquack.net/177/index.m3u8
 #EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="Познавательные" ,Investigation Discovery HD
 http://stream.mcquack.net/205/tracks-v1a1/mono.ts.m3u8
 
+
+
+#EXTINF:0 tvg-id="curiosity-stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/curiosity-stream.png" tvg-id="curiosity-stream" group-title="Познавательные", Curiosity
+https://ucdn.beetv.kz/bpk-tv/000009538/tve/index.m3u8
+
 #EXTINF:-1 group-title="Познавательные",Big Planet HD
 https://ucdn.beetv.kz/bpk-tv/000008052/tve/index.m3u8
 #EXTINF:-1 tvg-id="galaxy-tv" tvg-logo="https://iptvx.one/picons/galaxy-tv.png" group-title="Познавательные" ,Galaxy
@@ -1561,28 +1591,25 @@ https://a3569457567-s70378.cdn.ngenix.net/galaxy/1/index.m3u8
 #EXTINF:-1 tvg-id="galaxy-tv" tvg-logo="https://iptvx.one/picons/galaxy-tv.png" group-title="Познавательные" ,Galaxy (dmi3y-tv) 
 http://dmi3y-tv.online/hls/CH_GALAXYTV.m3u8
 
+#EXTINF:-1 tvg-id="galaxy-tv" tvg-logo="https://epg.iptvx.one/picons/galaxy-tv.png" group-title="Познавательные" ,Тайны галактики (beetv)
+https://ucdn.beetv.kz/bpk-tv/000000332/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="hgtv" tvg-logo="https://iptvx.one/picons/hgtv.png" group-title="Познавательные" ,HGTV HD
 
 #EXTINF:-1 tvg-id="history" tvg-logo="https://iptvx.one/picons/history.png" group-title="Познавательные" ,History
 https://liveovh010.cda.pl/zkr7GNESGht4_0Wk12c78A/17538736/2782059/enc004/historyhdraw/historyhdraw.m3u8
-#EXTINF:-1 tvg-id="history" tvg-logo="https://iptvx.one/picons/history.png" group-title="Познавательные" ,History HD beetv
-https://ucdn.beetv.kz/bpk-tv/000001000/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="h2" tvg-logo="https://iptvx.one/picons/h2.png" group-title="Познавательные",History2
 
 #EXTINF:-1 tvg-id="id-xtra-eu" tvg-logo="https://iptvx.one/picons/idxtra.png" group-title="Познавательные" ,ID Xtra Европа
 
 #EXTINF:-1 tvg-id="nano-hd" tvg-logo="https://iptvx.one/picons/nano-hd.png" group-title="Познавательные" ,Nano HD
 
-#EXTINF:-1 tvg-id="insight-tv-hd" tvg-logo="https://iptvx.one/picons/insight-tv-hd.png" group-title="Познавательные" ,Insight TV HD
-https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="luxury-hd" tvg-logo="https://iptvx.one/picons/luxury-hd.png" group-title="Познавательные",Luxury HD
 http://s1.tv-nano.com/Luxury_rec/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://iptvx.one/picons/nat-geo-wild.png" group-title="Познавательные", Nat Geo Wild
-https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-id="nat-geo-wild" tvg-logo="https://iptvx.one/picons/nat-geo-wild.png" group-title="Познавательные",Nat Geo Wild HD beetv
+
+#EXTINF:-1  tvg-id="nat-geo-wild" tvg-logo="https://iptvx.one/picons/nat-geo-wild.png" group-title="Познавательные",Nat Geo Wild HD (beetv)
 https://ucdn.beetv.kz/bpk-tv/000004474/tve/index.m3u8
-#EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://iptvx.one/picons/national-geographic.png" group-title="Познавательные" ,National Geographic
-https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://iptvx.one/picons/national-geographic.png" group-title="Познавательные" ,National Geographic (dmi3y-tv) 
 http://dmi3y-tv.online/hls/CH_NATIONALGEOGRAPHIC.m3u8
@@ -1590,14 +1617,7 @@ http://dmi3y-tv.online/hls/CH_NATIONALGEOGRAPHIC.m3u8
 http://dmi3y-tv.online/hls/CH_NATIONALGEOGRAPHICWILD.m3u8
 
 
-#EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://iptvx.one/picons/national-geographic.png" group-title="Познавательные" ,National Geographic HD beetv
-https://ucdn.beetv.kz/bpk-tv/000000034/tve/index.m3u8
-#EXTINF:-1 group-title="Познавательные" ,Visast History HD beetv 
-https://ucdn.beetv.kz/bpk-tv/000005528/tve/index.m3u8
-#EXTINF:-1 group-title="Познавательные" ,VIASAT Nature HD beetv
-https://ucdn.beetv.kz/bpk-tv/000006482/tve/index.m3u8
-#EXTINF:-1 group-title="Познавательные" ,Viasat Explore HD beetv
-https://ucdn.beetv.kz/bpk-tv/000004157/tve/index.m3u8
+
 
 
 #EXTINF:-1 tvg-id="smotrim-100-fakty" group-title="Познавательные",СМОТРИМ 100% ФАКТЫ
@@ -1630,6 +1650,15 @@ http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
 
 #EXTINF:-1 tvg-id="travel-adventure" tvg-logo="https://iptvx.one/picons/travel-adventure.png" group-title="Познавательные" ,Travel+Adventure
 
+#EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://iptvx.one/picons/national-geographic.png" group-title="Познавательные" ,National Geographic HD beetv
+https://ucdn.beetv.kz/bpk-tv/000000034/tve/index.m3u8
+#EXTINF:-1 group-title="Познавательные" ,Visast History HD beetv 
+https://ucdn.beetv.kz/bpk-tv/000005528/tve/index.m3u8
+#EXTINF:-1 group-title="Познавательные" ,VIASAT Nature HD beetv
+https://ucdn.beetv.kz/bpk-tv/000006482/tve/index.m3u8
+#EXTINF:-1 tvg-id="viasat-explore" group-title="Познавательные" tvg-logo="https://iptvx.one/picons/viasat-explore.png",Viasat Explore HD beetv
+https://ucdn.beetv.kz/bpk-tv/000004157/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="viasat-explore" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Познавательные" ,Viju EXPLORE
 http://158.101.222.193:88/georgia_play.php?id=viasatexp
 #EXTINF:-1 tvg-id="viasat-nature-history-hd" tvg-logo="https://iptvx.one/picons/viasat-nature-history-hd.png" group-title="Познавательные" ,Viju+ planet
@@ -1640,8 +1669,7 @@ http://158.101.222.193:88/georgia_play.php?id=viasatexp
 http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
 #EXTINF:-1 tvg-id="arsenaltv" tvg-logo="https://iptvx.one/picons/arsenaltv.png" group-title="Познавательные",Арсенал
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Arsenal_HD
-#EXTINF:-1 tvg-id="v-mire-zhivotnyx-hd" tvg-logo="https://iptvx.one/picons/v-mire-zhivotnyx.png" group-title="Познавательные" ,В мире животных
-https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="glazami-turista" tvg-logo="https://iptvx.one/picons/glazami-turista.png" group-title="Познавательные",Глазами туриста HD
 
 #EXTINF:-1 tvg-id="zdorovoe-tv" tvg-logo="https://iptvx.one/picons/zdorovoe-tv.png" group-title="Познавательные" ,Здоровое ТВ
@@ -1659,7 +1687,7 @@ http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="Познавательные" ,Моя Планета  (dmi3y-tv) 
 http://dmi3y-tv.online/hls/CH_MOYA_PLANETA.m3u8
 
-#EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="Познавательные"  ,Моя Планета HD beetv
+#EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="Познавательные"  ,Моя Планета HD (beetv)
 https://ucdn.beetv.kz/bpk-tv/000001049/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="morskoy" tvg-logo="https://iptvx.one/picons/morskoy.png" group-title="Познавательные",Моя стихия
@@ -1682,10 +1710,13 @@ http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="otkryty-mir" tvg-logo="https://iptvx.one/picons/otkryty-mir.png" group-title="Познавательные",Открытый мир
 http://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1 tvg-id="eureka-hd" tvg-logo="https://iptvx.one/picons/kosmichesky.png" group-title="Познавательные" ,Первый космический
-https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="poexali" tvg-logo="https://iptvx.one/picons/poexali.png" group-title="Познавательные" ,Поехали!
 https://stream-msk-05.ott.tricolor.tv:443/dtv/id367_MSKSG-PVR-1--Poehali/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1NDIxOTAwNzk1ODc0MiIsImV4cCI6MTc2MDc4MDAzMCwiaHdpZCI6IjI0MDEzMDg2NDk0MTJiNTQyZjViN2NlMzdkMWE3N2UwMjU0YWQzZTY0NDQ1YTkyZWVmYjhjYTNmOWI1M2VlZTEiLCJsYXN0X3JlcV9kYXRlIjoxNzYwMTc1MjMwLCJzZXNzaW9uX2lkIjoiODRiNmY0NGU1MDNiYWViZTE5MTAxN2MyOTNhYzg1MTUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.Ccsl9avktUTAxJDOvsUN_TLZdz9rKOJt8n27XWUDGXc
+
+#EXTINF:-1 tvg-id="poexali" tvg-logo="https://iptvx.one/picons/poexali.png" group-title="Познавательные" ,Поехали! (beeetv)
+https://ucdn.beetv.kz/bpk-tv/000002991/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="prikluchenia-hd" tvg-logo="http://epg.it999.ru/img2/2311.png" group-title="Познавательные" ,Приключения HD
 
 #EXTINF:-1 tvg-id="rzhd-tv" tvg-logo="https://iptvx.one/picons/rzhd-tv.png" group-title="Познавательные" ,РЖД HD
@@ -1696,8 +1727,6 @@ http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 http://list.onlinetv-sochi.ru:8080/live/view55mod.php?name_id=Telepyt
 #EXTINF:-1 tvg-id="sovsek" tvg-logo="https://iptvx.one/picons/sovsek.png" group-title="Познавательные" ,Совершенно Секретно
 
-#EXTINF:-1 tvg-id="texno-24" tvg-logo="https://iptvx.one/picons/texno-24.png" group-title="Познавательные" ,Техно 24
-https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="texno-24" tvg-logo="https://iptvx.one/picons/texno-24.png" group-title="Познавательные" ,Техно 24  beetv
 https://ucdn.beetv.kz/bpk-tv/000000008/tve/index.m3u8 
 #EXTINF:-1 group-title="Познавательные" ,Живая природа HD beetv
@@ -2003,6 +2032,17 @@ https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant
 
 
 
+
+
+
+
+
+#EXTINF:-1 tvg-id="Первый Евразия KZ" group-title="KZ"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D1%8F.png" catchup-days="0", Первый Евразия KZ
+http://live.uspeh-bil.ru/8520/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:0 type="stream" channelId="2518" group-title="KZ"  tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/pervy-kanal-eurasia-kz.png" tvg-id="pervy-kanal-eurasia-kz" tvg-country="KZ", Первый канал Евразия (beetv)
+https://ucdn.beetv.kz/bpk-tv/000000669/tve/index.m3u8
+
 #EXTINF:-1 tvg-id="QazaqstanInternational.kz@SD" group-title="KZ" ,Qazaqstan Int(1080p) beetv
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 #EXTINF:-1 tvg-id="Qazaqstan.kz@SD" group-title="KZ" ,Qazaqstan TV (720p)beetv
@@ -2015,6 +2055,9 @@ https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 tvg-id="Aqtobe.kz@SD" group-title="KZ" ,Aqtóbe (576p)
 https://stream.kaztrk.kz/regional/aktobetv/index.m3u8
+#EXTINF:-1 tvg-id="AQTOBE KZ" group-title="KZ"  tvg-logo="https://icon.uspeh-bil.ru/icon/AQTOBE%20KZ.png" catchup-days="0", AQTOBE KZ
+http://live.uspeh-bil.ru/9306/video.m3u8?token=fNjYbokc5s3L9KSM
+
 #EXTINF:-1 tvg-id="Atyray.kz@SD" group-title="KZ" ,Atyraý (720p) beetv
 https://stream.kaztrk.kz/regional/atyrautv/index.m3u8
 #EXTINF:-1 tvg-id="Novoetelevidenie.kz@SD" group-title="KZ" ,Новое телевидение beetv
@@ -2023,12 +2066,38 @@ http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
 https://ucdn.beetv.kz/bpk-tv/000004211/tve/index.m3u8
 #EXTINF:-1 group-title="KZ" ,РИКА-ТВ (Актобе) beetv
 https://ucdn.beetv.kz/bpk-tv/000001514/tve/index.m3u8
+
+#EXTINF:-1 group-title="KZ" ,РИКА-ТВ (Актобе) UspehTv
+https://ucdn.beetv.kz/bpk-tv/000001514/tve/index.m3u8
+
 #EXTINF:-1 group-title="KZ" ,НТК beetv
 https://ucdn.beetv.kz/bpk-tv/000000673/tve/index.m3u8
 #EXTINF:-1  group-title="KZ" ,31 Канал beetv
 https://ucdn.beetv.kz/bpk-tv/000000663/tve/index.m3u8
 #EXTINF:-1 tvg-id="31Kanal.kz@SD" tvg-logo="https://www.ikegami.co.jp/files/co/news/20250903_kazakhstanChannel31/Channel31_Logo.jpg" group-title="KZ" ,31 Kanal (576p)
 http://stream.mcquack.net/388/index.m3u8
+
+#EXTINF:0 type="stream"   group-title="KZ" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/toy-duman.png" tvg-id="toy-duman" tvg-country="KZ", Той Думан
+https://ucdn.beetv.kz/bpk-tv/000002936/tve/index.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2485,7 +2554,9 @@ https://ucdn.beetv.kz/bpk-tv/000002478/tve/index.m3u8
 #====== Новые Каналы по Токену
 
 #EXTINF:-1 tvg-id="Первый канал" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20+0%20(%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8001/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Первый канал
-
+http://live.uspeh-bil.ru/8001/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Первый канал HD" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20FHD.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8150/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Первый канал HD
+http://live.uspeh-bil.ru/8150/video.m3u8?token=fNjYbokc5s3L9KSM
 #EXTINF:-1 tvg-id="Россия 1" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201%20+0%20(%D0%90%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8002/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Россия 1
 http://live.uspeh-bil.ru/8002/video.m3u8?token=fNjYbokc5s3L9KSM
 
@@ -2497,14 +2568,11 @@ http://live.uspeh-bil.ru/8121/video.m3u8?token=fNjYbokc5s3L9KSM
 #EXTINF:-1 tvg-id="Мир" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B8%D1%80%20HD.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8641/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Мир
 http://live.uspeh-bil.ru/8641/video.m3u8?token=fNjYbokc5s3L9KSM
 
-
-#EXTINF:-1 tvg-id="Мир (+4)" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/_4.png" catchup-days="0", Мир (+4)
-http://live.uspeh-bil.ru/8922/video.m3u8?token=fNjYbokc5s3L9KSM
-
-
 #EXTINF:-1 tvg-id="НТВ" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20+0%20(%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8003/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", НТВ
 http://live.uspeh-bil.ru/8003/video.m3u8?token=fNjYbokc5s3L9KSM
 
+#EXTINF:-1 tvg-id="НТВ HD" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8156/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", НТВ HD
+http://live.uspeh-bil.ru/8156/video.m3u8?token=fNjYbokc5s3L9KSM
 
 #EXTINF:-1 tvg-id="НТВ МИР" group-title="Общественные+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20+0%20(%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8011/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", НТВ МИР
 http://live.uspeh-bil.ru/8011/video.m3u8?token=fNjYbokc5s3L9KSM
@@ -2553,6 +2621,8 @@ http://live.uspeh-bil.ru/8037/video.m3u8?token=fNjYbokc5s3L9KSM
 
 ================================================================================
 ================================================================================
+
+
 
 
 
@@ -2822,118 +2892,124 @@ http://live.uspeh-bil.ru/8369/video.m3u8?token=fNjYbokc5s3L9KSM
 
 
 
-#EXTINF:-1 tvg-id="Патриот" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%BE%D1%82.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8285/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", Патриот
+#EXTINF:-1 tvg-id="Патриот" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%BE%D1%82.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8285/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", Патриот
 http://live.uspeh-bil.ru/8285/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="viju TV1000 русское HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/Viju%20TV1000%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8050/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", viju TV1000 русское HD
+#EXTINF:-1 tvg-id="viju TV1000 русское HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/Viju%20TV1000%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8050/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", viju TV1000 русское HD
 http://live.uspeh-bil.ru/8050/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="ПОБЕДА" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0%20HD.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8391/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", ПОБЕДА
+#EXTINF:-1 tvg-id="ПОБЕДА" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0%20HD.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8391/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", ПОБЕДА
 http://live.uspeh-bil.ru/8391/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Мосфильм. Золотая коллекция" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.%20%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8707/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Мосфильм. Золотая коллекция
+#EXTINF:-1 tvg-id="Мосфильм. Золотая коллекция" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.%20%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8707/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Мосфильм. Золотая коллекция
 http://live.uspeh-bil.ru/8707/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Советская киноклассика HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/sov.png" catchup-days="0", Советская киноклассика HD
+#EXTINF:-1 tvg-id="Советская киноклассика HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/sov.png" catchup-days="0", Советская киноклассика HD
 http://live.uspeh-bil.ru/9461/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Наше HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8059/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Наше HD
+#EXTINF:-1 tvg-id="Наше HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8059/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Наше HD
 http://live.uspeh-bil.ru/8059/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="НАШЕ НОВОЕ КИНО" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8044/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", НАШЕ НОВОЕ КИНО
+#EXTINF:-1 tvg-id="НАШЕ НОВОЕ КИНО" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8044/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", НАШЕ НОВОЕ КИНО
 http://live.uspeh-bil.ru/8044/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Наше Мужское HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20HD%20orig.png" catchup-days="0", Наше Мужское HD
+#EXTINF:-1 tvg-id="Наше Мужское HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20HD%20orig.png" catchup-days="0", Наше Мужское HD
 http://live.uspeh-bil.ru/8740/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Русский роман" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8010/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Русский роман
+#EXTINF:-1 tvg-id="Русский роман" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8010/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Русский роман
 http://live.uspeh-bil.ru/8010/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Русский Иллюзион" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8132/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Русский Иллюзион
+#EXTINF:-1 tvg-id="Русский Иллюзион" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8132/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Русский Иллюзион
 http://live.uspeh-bil.ru/8132/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Русский бестселлер" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D0%B5%D1%81%D1%82%D1%81%D0%B5%D0%BB%D0%BB%D0%B5%D1%80%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8162/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Русский бестселлер
+#EXTINF:-1 tvg-id="Русский бестселлер" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D0%B5%D1%81%D1%82%D1%81%D0%B5%D0%BB%D0%BB%D0%B5%D1%80%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8162/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Русский бестселлер
 http://live.uspeh-bil.ru/8162/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Красная Линия" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8390/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Красная Линия
+#EXTINF:-1 tvg-id="Красная Линия" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8390/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Красная Линия
 http://live.uspeh-bil.ru/8390/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Дом Кино" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8136/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Дом Кино
+#EXTINF:-1 tvg-id="Дом Кино" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8136/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Дом Кино
 http://live.uspeh-bil.ru/8136/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Дом Кино Премиум HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%83%D0%BC%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8313/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Дом Кино Премиум HD
+#EXTINF:-1 tvg-id="Дом Кино Премиум HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%83%D0%BC%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8313/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Дом Кино Премиум HD
 http://live.uspeh-bil.ru/8313/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Классика Кино" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/kino1.png" catchup-days="0", Классика Кино
+#EXTINF:-1 tvg-id="Классика Кино" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/kino1.png" catchup-days="0", Классика Кино
 http://live.uspeh-bil.ru/9487/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Ретро" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%B5%D1%82%D1%80%D0%BE%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8331/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Ретро
+#EXTINF:-1 tvg-id="Ретро" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%B5%D1%82%D1%80%D0%BE%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8331/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Ретро
 http://live.uspeh-bil.ru/8331/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="День Победы HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D0%B5%D0%BD%D1%8C%20%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/9221/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", День Победы HD
+#EXTINF:-1 tvg-id="День Победы HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D0%B5%D0%BD%D1%8C%20%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/9221/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", День Победы HD
 http://live.uspeh-bil.ru/9221/video.m3u8?token=fNjYbokc5s3L9KSM
-#EXTINF:-1 tvg-id="Иллюзион+" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD+%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8134/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Иллюзион+
+#EXTINF:-1 tvg-id="Иллюзион+" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD+%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8134/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Иллюзион+
 http://live.uspeh-bil.ru/8134/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Любимое HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8310/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Любимое HD
+#EXTINF:-1 tvg-id="Любимое HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8310/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Любимое HD
 http://live.uspeh-bil.ru/8310/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Романтичное HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8948/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", Романтичное HD
+#EXTINF:-1 tvg-id="Романтичное HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8948/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", Романтичное HD
 http://live.uspeh-bil.ru/8948/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Душевное HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D1%83%D1%88%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5%20%D0%BA%D0%B8%D0%BD%D0%BE%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8296/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Душевное HD
+#EXTINF:-1 tvg-id="Душевное HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%94%D1%83%D1%88%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5%20%D0%BA%D0%B8%D0%BD%D0%BE%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8296/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Душевное HD
 http://live.uspeh-bil.ru/8296/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="START Air HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/START%20Air%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8398/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", START Air HD
+#EXTINF:-1 tvg-id="START Air HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/START%20Air%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8398/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", START Air HD
 http://live.uspeh-bil.ru/8398/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="START World HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/START%20World%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8402/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", START World HD
+#EXTINF:-1 tvg-id="START World HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/START%20World%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8402/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", START World HD
 http://live.uspeh-bil.ru/8402/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Феникс+ Кино" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A4%D0%B5%D0%BD%D0%B8%D0%BA%D1%81%20%D0%BF%D0%BB%D1%8E%D1%81%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8412/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Феникс+ Кино
+#EXTINF:-1 tvg-id="Феникс+ Кино" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A4%D0%B5%D0%BD%D0%B8%D0%BA%D1%81%20%D0%BF%D0%BB%D1%8E%D1%81%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8412/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Феникс+ Кино
 http://live.uspeh-bil.ru/8412/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Мир сериала HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B8%D1%80%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8662/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Мир сериала HD
+#EXTINF:-1 tvg-id="Мир сериала HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B8%D1%80%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8662/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Мир сериала HD
 http://live.uspeh-bil.ru/8662/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Комедия" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8648/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Комедия
+#EXTINF:-1 tvg-id="Комедия" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8648/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Комедия
 http://live.uspeh-bil.ru/8648/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="CineMan Военные Сериалы HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/cineman-vovserials.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8574/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan Военные Сериалы HD
+#EXTINF:-1 tvg-id="CineMan Военные Сериалы HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/cineman-vovserials.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8574/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan Военные Сериалы HD
 http://live.uspeh-bil.ru/8574/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="CineMan РуКино HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/cineman-rukino.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8871/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan РуКино HD
+#EXTINF:-1 tvg-id="CineMan РуКино HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/cineman-rukino.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8871/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan РуКино HD
 http://live.uspeh-bil.ru/8871/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="CineMan Дубляж СССР HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/CineManDUBCCCP.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/9498/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan Дубляж СССР HD
+#EXTINF:-1 tvg-id="CineMan Дубляж СССР HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/CineManDUBCCCP.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/9498/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan Дубляж СССР HD
 http://live.uspeh-bil.ru/9498/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="CineMan СССР HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/CineMan%20%D0%A1%D0%A1%D0%A1%D0%A0%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/9121/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan СССР HD
+#EXTINF:-1 tvg-id="CineMan СССР HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/CineMan%20%D0%A1%D0%A1%D0%A1%D0%A0%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/9121/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan СССР HD
 http://live.uspeh-bil.ru/9121/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="CineMan Сваты HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/cineman-svaty.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8825/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan Сваты HD
+#EXTINF:-1 tvg-id="CineMan Сваты HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/cineman-svaty.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8825/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", CineMan Сваты HD
 http://live.uspeh-bil.ru/8825/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="MM Сваты HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8893/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", MM Сваты HD
+#EXTINF:-1 tvg-id="MM Сваты HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8893/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", MM Сваты HD
 http://live.uspeh-bil.ru/8893/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="MM USSR Комедия HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8744/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", MM USSR Комедия HD
+#EXTINF:-1 tvg-id="Kernel TV Сваты HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/kernel_svaty.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/9080/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", Kernel TV Сваты HD
+http://live.uspeh-bil.ru/9080/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="BCU Сваты HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/BCU%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8889/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", BCU Сваты HD
+http://live.uspeh-bil.ru/8889/video.m3u8?token=fNjYbokc5s3L9KSM
+
+
+#EXTINF:-1 tvg-id="MM USSR Комедия HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8744/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", MM USSR Комедия HD
 http://live.uspeh-bil.ru/8744/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="MM USSR Драма HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8894/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", MM USSR Драма HD
+#EXTINF:-1 tvg-id="MM USSR Драма HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8894/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", MM USSR Драма HD
 http://live.uspeh-bil.ru/8894/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="MM USSR Сказки HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8616/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", MM USSR Сказки HD
+#EXTINF:-1 tvg-id="MM USSR Сказки HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8616/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", MM USSR Сказки HD
 http://live.uspeh-bil.ru/8616/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="MM USSR 1941-1945 HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%201941-1945%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8614/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", MM USSR 1941-1945 HD
+#EXTINF:-1 tvg-id="MM USSR 1941-1945 HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%201941-1945%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8614/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", MM USSR 1941-1945 HD
 http://live.uspeh-bil.ru/8614/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="MM USSR Приключения HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8615/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", MM USSR Приключения HD
+#EXTINF:-1 tvg-id="MM USSR Приключения HD" group-title="Кино (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/MM%20USSR%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/8615/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", MM USSR Приключения HD
 http://live.uspeh-bil.ru/8615/video.m3u8?token=fNjYbokc5s3L9KSM
 
-#EXTINF:-1 tvg-id="Kernel TV Сваты HD" group-title="Кино и сериалы (рос)+"  tvg-logo="https://icon.uspeh-bil.ru/icon/kernel_svaty.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/9080/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", Kernel TV Сваты HD
-http://live.uspeh-bil.ru/9080/video.m3u8?token=fNjYbokc5s3L9KSM
+
 
 
 
@@ -3320,8 +3396,6 @@ http://live.uspeh-bil.ru/8455/video.m3u8?token=fNjYbokc5s3L9KSM
 http://live.uspeh-bil.ru/8875/video.m3u8?token=fNjYbokc5s3L9KSM
 #EXTINF:-1 tvg-id="BCU Catastrophe HD" group-title="Киноканалы+"  tvg-logo="https://icon.uspeh-bil.ru/icon/BCU%20Catastrophe%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8877/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", BCU Catastrophe HD
 http://live.uspeh-bil.ru/8877/video.m3u8?token=fNjYbokc5s3L9KSM
-#EXTINF:-1 tvg-id="BCU Сваты HD" group-title="Киноканалы+"  tvg-logo="https://icon.uspeh-bil.ru/icon/BCU%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8889/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", BCU Сваты HD
-http://live.uspeh-bil.ru/8889/video.m3u8?token=fNjYbokc5s3L9KSM
 #EXTINF:-1 tvg-id="BCU History HD" group-title="Киноканалы+"  tvg-logo="https://icon.uspeh-bil.ru/icon/BCU%20History%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8881/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", BCU History HD
 http://live.uspeh-bil.ru/8881/video.m3u8?token=fNjYbokc5s3L9KSM
 #EXTINF:-1 tvg-id="BCU Romantic HD" group-title="Киноканалы+"  tvg-logo="https://icon.uspeh-bil.ru/icon/BCU%20Romantic%20HD.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8884/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", BCU Romantic HD
@@ -3397,11 +3471,99 @@ http://live.uspeh-bil.ru/9071/video.m3u8?token=fNjYbokc5s3L9KSM
 #EXTINF:-1 tvg-id="Kernel TV Счастливого нового года HD" group-title="Киноканалы+"  tvg-logo="https://icon.uspeh-bil.ru/icon/kernel_happy_new_year.png" catchup="default" catchup-days="3" catchup-source="http://live.uspeh-bil.ru/9084/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="3", Kernel TV Счастливого нового года HD
 http://live.uspeh-bil.ru/9084/video.m3u8?token=fNjYbokc5s3L9KSM
 
+#EXTINF:-1 tvg-id="BeeTV Movies KZ" group-title="Киноканалы+"  tvg-logo="https://icon.uspeh-bil.ru/icon/BeeTV%20Movies%202.png" catchup-days="0", BeeTV Movies KZ
+http://live.uspeh-bil.ru/9310/video.m3u8?token=fNjYbokc5s3L9KSM
 
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=================================================
+=================================================
+
+
+
+
+
+#EXTINF:-1 tvg-id="Первый канал" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20+0%20(%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8001/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Первый канал
+http://live.uspeh-bil.ru/8001/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Первый канал HD" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20FHD.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8150/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Первый канал HD
+http://live.uspeh-bil.ru/8150/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Первый канал (+2)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20+2.png" catchup-days="0", Первый канал (+2)
+http://live.uspeh-bil.ru/8425/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Первый канал (+4)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20+3%20(%D0%9E%D0%BC%D1%81%D0%BA).png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8145/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", Первый канал (+4)
+http://live.uspeh-bil.ru/8145/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Первый канал (+6)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20+6.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8299/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", Первый канал (+6)
+http://live.uspeh-bil.ru/8299/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Первый канал Европа" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B0.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8120/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Первый канал Европа
+http://live.uspeh-bil.ru/8120/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Россия 1" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201%20+0%20(%D0%90%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8002/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Россия 1
+http://live.uspeh-bil.ru/8002/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Россия 1 HD" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201%20+0%20(%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8152/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Россия 1 HD
+http://live.uspeh-bil.ru/8152/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Россия 1 (+2)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201%20+2%20(%D0%A3%D1%84%D0%B0).png" catchup-days="0", Россия 1 (+2)
+http://live.uspeh-bil.ru/8426/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Россия 1 (+4)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201%20+4%20(%D0%90%D0%B1%D0%B0%D0%BA%D0%B0%D0%BD-%D0%9E%D1%80%D0%B8%D0%BE%D0%BD).png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8102/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", Россия 1 (+4)
+http://live.uspeh-bil.ru/8102/video.m3u8?token=fNjYbokc5s3L9KSM
+#EXTINF:-1 tvg-id="Россия 1 (+6)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201%20orig.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8300/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", Россия 1 (+6)
+http://live.uspeh-bil.ru/8300/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="НТВ" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20+0%20(%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8003/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", НТВ
+http://live.uspeh-bil.ru/8003/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="НТВ HD" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8156/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", НТВ HD
+http://live.uspeh-bil.ru/8156/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="НТВ (+2)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20+2%20(%D0%9D%D0%B5%D1%84%D1%82%D0%B5%D0%BA%D0%B0%D0%BC%D1%81%D0%BA).png" catchup-days="0", НТВ (+2)
+http://live.uspeh-bil.ru/8427/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="НТВ (+4)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/ntv4.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8225/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", НТВ (+4)
+http://live.uspeh-bil.ru/8225/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="НТВ (+6)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20+0%20(%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA).png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8298/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", НТВ (+6)
+http://live.uspeh-bil.ru/8298/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="НТВ МИР" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9D%D0%A2%D0%92%20+0%20(%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8011/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", НТВ МИР
+http://live.uspeh-bil.ru/8011/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="СТС" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A1%D0%A2%D0%A1%20+0%20(%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA).png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8005/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", СТС
+http://live.uspeh-bil.ru/8005/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="СТС (+4)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/ctc_4+.png" catchup="default" catchup-days="1" catchup-source="http://live.uspeh-bil.ru/8195/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="1", СТС (+4)
+http://live.uspeh-bil.ru/8195/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="Мир" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B8%D1%80%20HD.png" catchup="default" catchup-days="14" catchup-source="http://live.uspeh-bil.ru/8641/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="14", Мир
+http://live.uspeh-bil.ru/8641/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="Мир HD" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B8%D1%80%20HD.png" catchup="default" catchup-days="7" catchup-source="http://live.uspeh-bil.ru/8560/video-${start}-${duration}.m3u8?token=fNjYbokc5s3L9KSM" timeshift="7", Мир HD
+http://live.uspeh-bil.ru/8560/video.m3u8?token=fNjYbokc5s3L9KSM
+
+#EXTINF:-1 tvg-id="Мир (+4)" group-title="Федеральные пл +"  tvg-logo="https://icon.uspeh-bil.ru/icon/_4.png" catchup-days="0", Мир (+4)
+http://live.uspeh-bil.ru/8922/video.m3u8?token=fNjYbokc5s3L9KSM
 
 
 
