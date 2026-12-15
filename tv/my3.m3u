@@ -13,6 +13,11 @@
 #EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН-3-.15.12.26 19:40" ,ОБН-mu3-.15.12.26 19:40 токен12.12.26
 https://cdn.ntv.ru/vitrina/index.m3u8
 
+
+
+
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD"  group-title="ОБН-3-.15.12.26 19:40" ,победа тест  ontvtimehd.top
+https://r2.awmcdn.link/r2/memfs/aRXODqJFflcgsW8ZgqSuPQ:1797401634/a4feb1b0-5aca-441e-9385-b702fc72a0ca_output_0.m3u8
 == Новый плей лист по токену начинается со строки 3000
 
 
@@ -59,6 +64,13 @@ https://salam-kz-nls-65.rtbcdn.ru/dive/river-3-3123.rtbcdn.ru/1fZQ_Vm9LIOi4utsAp
 
 #EXTINF:-1 tvg-id="pervy"  tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,Первый канал SD (russian-tv.com) test
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-3k_v5.m3u8
+
+
+#EXTINF:-1 tvg-id="pervy"  tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,Первый канал SD (russian-tv.com) test
+https://stream.russian-tv.com/stream?channel=perviy
+
+
+
 
 #EXTINF:-1 tvg-id="ChannelOne.ru@Europe" tvg-logo="https://iptvx.one/picons/pervy.png"  group-title="Общественные" ,Первый канал Европа
 https://streaming.thestream.cyou/live/210.m3u8
@@ -1195,6 +1207,10 @@ http://dmi3y-tv.online/hls/smotrim/CH_RADIO_ROSSII.m3u8
 
 #EXTINF:-1 group-title="Кино и сериалы",Жизнь и кино (Rutube)
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=5Z6XUiXTN5xFPAFfg02tVQ&e=2077359309&scheme=https
+
+#EXTINF:-1 tvg-id="russkaya-komedia" group-title="Кино и сериалы",Комедия test (tvix.live)
+https://tvcdnpotok.com/JqFzRfjBEybJPQWlFqVciQ/510/1797375590/index.m3u8
+
 
 #EXTINF:-1 group-title="Кино и сериалы",Кинопремьера HD
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
